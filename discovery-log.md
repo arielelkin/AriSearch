@@ -1,5 +1,137 @@
 # Current research state for two convex tiles
 
+## Restart checkpoint — 2026-11-21
+
+**Unresolved.** No tested pair currently qualifies as a live aperiodic
+candidate. The audited results are restricted construction obstructions
+and exact periodic escapes. In particular a compatible local patch,
+or exclusion of the smallest translation quotients, does not establish
+plane existence or universal aperiodicity.
+
+- **Directed contacts.** The
+  [four-right return report](research/searches/p5q7-four-right-cross-return-2026-11-21.md)
+  records the finite-window incidence failures, an exact same-index
+  4P+2Q torus, and the different cross-index pair. The latter has
+  16 exact eight-tile patches, one aligned 14-tile two-cross patch and
+  no six- or twelve-face quotient under its forced roles. Its
+  independently reviewed reflected Q chains impose a common nonzero
+  translation in every admitted tiling. The review checked full-side
+  mating under the no-T proof and unique P attachment for both Q poses.
+  This closes the exact cross-index palette for aperiodicity. Plane
+  existence and a rank-two period for this fixed pair remain unresolved.
+  The earlier periodic
+  [pentagon–heptagon families](research/searches/pentagon-heptagon-first-metric-torus-2026-11-21.md),
+  [two-star P5/Q8](research/searches/p5q8-two-star-periodic-family-2026-11-21.md)
+  and [blocked-port variant](research/searches/p5q8-blocked-port-word-periodic-carrier-2026-11-21.md)
+  supply positive controls. The [P6/Q6 endpoint test](research/searches/p6q6-fixed-S-role-endpoint-gate-luna-2026-11-21.py)
+  excludes the fixed S-role cover with even side-class multiplicities in a
+  one-P/one-Q inventory. Dropping that parity condition admits an endpoint
+  assignment. Metric closure and larger covers remain open.
+- **Hosted junctions.** The audited [three-pentagon cap gate](research/searches/p5q7-hosted-three-pentagon-cap-gate-2026-11-21.md)
+  has 64 first-cap states, eight with individual outward domains,
+  and zero simultaneous completions. Its two seven-tile witnesses
+  differ at one outward site only. The [hosted right pair](research/searches/p5q7-hosted-right-pair-2026-11-21.md)
+  establishes compulsory host splitting. The [resonance cap report](research/searches/p5q7-hosted-resonance-cap-obstruction-2026-11-21.md)
+  identifies the simultaneous-cap failure in the preceding fixture. The exact
+  [y=112 check](research/searches/p5q7-hosted-y112-angle-gate-2026-11-21.md)
+  closes the final nonbaseline test at a compulsory outward angle.
+- **Source compilers.** The reviewed
+  [Sturmian whole-cell and small-cut gate](research/literature/sturmian-lattice-convex-cut-2026-11-21.md)
+  and [four-cell marked macro](research/searches/sturmian-four-cell-chord-gate-2026-11-21.md)
+  preserve actual source coordinates and incident bars. The recurrent
+  S–S–M–L macro excludes chord-only cuts and seam forests that use only
+  its four existing reflex endpoints. The
+  [Penrose midpoint dual audit](research/searches/penrose-edge-midpoint-dual-periodic-omissions-2026-11-21.md)
+  supplies periodic quadrilateral omissions for the two fixed rules.
+  The [Penrose branch-edge fusion gate](research/searches/penrose-branch-edge-fusion-2026-11-21.md)
+  closes the symmetric complementary-inset rule for common and
+  independently fixed source insets. Arbitrarily placed junctions
+  remain outside that gate.
+- **Crossing heights and side labels.** The [intrinsic height fixture](research/searches/p5q8-intrinsic-crossing-height-2026-11-21.md)
+  forces a horizontal period. Its [asymmetric variant](research/searches/p5q8-asymmetric-crossing-height-2026-11-21.md)
+  has a six-face torus and a forced two-step translation of length 6.
+  The [equiangular singleton report](research/searches/equiangular-singleton-same-species-gate-2026-11-21.md)
+  identifies the native seam and incidence assumptions behind its exclusions.
+- **Dissections.** The [six-spoke Hat report](research/searches/hat-six-spoke-inner-hexagon-obstruction-2026-11-21.md)
+  treats a genuine inner hexagon with at most one new outer endpoint and a
+  pentagonal core with six original anchors. The [bare Ammann A outline](research/searches/ammann-a4-unmarked-a-periodic-compiler-gate-2026-11-21.md)
+  admits a periodic tiling that any fixed dissection inherits. The
+  [acute-free parent lemma](research/searches/acute-free-convex-parent-seam-forest-2026-11-21.md)
+  rules out a convex parent with a right corner in a proper finite partition
+  when each piece has at most two right angles and all its other angles are obtuse.
+- **Row multipliers.** The [density argument](research/searches/row-multiplier-density-gate-luna-2026-11-21.md)
+  requires intrinsically ordered rows, coherent orientation and discrete marks.
+  The tested [strip and rail geometries](research/searches/row-profile-reflection-and-rail-obstructions-2026-11-21.md)
+  have periodic escapes or fail the required joins. A geometric realization of
+  both update branches remains open.
+
+**First restart test.** Keep the no-T four-right P5/Q7 incidence,
+and design two distinct geometric continuations across the Q3–Q5
+seam by allowing both native endpoint orders. The previous
+cross-index fixture permits only one. First compare two-step
+isometries for a common forced axis or translation. Then require
+one exact 2×2 patch joining two neighboring chains at two
+consecutive crosses. Both continuation choices must occur locally,
+and their allowed joint states must form a proper subset of the
+product of the individual state sets, including mirrored
+placements. Advance only on exact positive coupled patches.
+Stop the design if the endpoints collapse the two choices,
+every continuation forces a common period, or the cross-chain
+choices are independent. There is no candidate metric for this
+restart test.
+
+A proposed alternative pairs each Q with exactly one Q neighbor along a
+whole side. Under the same edge-to-edge four-right incidence, the bulk
+ratio is four P per Q dimer. Its 12 exposed Q sides consume all 12
+non-arm P sides. At each of the ten Q corners away from the dimer seam,
+the two neighboring P must share a P–P seam. The four P–P arm seams
+per dimer supply only four endpoints away from right crosses. This
+bulk deficit rules out the dimer alternative.
+
+The alternative source routes require genuinely nonsymmetric
+or context-dependent Penrose junctions, or a new outer leaf or
+internal cycle in the Sturmian macro with an intrinsic source-bar
+decoder.
+
+For a focused replay of the latest contact and source evidence:
+
+```text
+mise exec -- conda run --no-capture-output -n arisearch sage research/searches/p5q7-four-right-cross-return-2026-11-21.sage
+mise exec -- conda run --no-capture-output -n arisearch python research/searches/p5q7-cross-index-12-face-gate-2026-11-21.py
+mise exec -- conda run --no-capture-output -n arisearch sage research/searches/sturmian-four-cell-chord-gate-2026-11-21.sage
+```
+
+All 16 standalone Python and Sage checkers in the November additions passed
+during pre-commit review. The separate
+`mise run discovery-checkpoint` verifies the retained discovery bundles
+and tests. The historical registry has its own replay via `mise run replay`.
+
+## Next-session recommendation — 2026-10-25
+
+**Unresolved; zero live leads. Work backward from a forcing mechanism.** This
+refines the contact-first proposal below: joint geometry should support an
+explicit mechanism, rather than another standalone shape catalogue. No new
+research run is started by this recommendation.
+
+1. **Choose a precise proof target:** every admitted tiling must form
+   intrinsically recognizable clusters that regroup indefinitely. One sufficient
+   nonperiodicity criterion is nonempty, translation-equivariant marker sets
+   whose minimum separation tends to infinity; these properties require proof.
+2. **Design one actual parent/contact scheme:** draw the two proposed convex
+   shapes and parent clusters; write boundary equations, identify the junction
+   that could force grouping, and explain how recognition could recur at larger
+   scales. An unspecified hierarchy does not justify enumeration.
+3. **Attack it before metric search:** test reflected alternatives, partial
+   contacts, species omission and periodic strips. Compare stopped routes and
+   state exactly which obstruction premise changes.
+4. **Use exact joint geometry to realize a surviving scheme.** Prove infinite
+   extension and compulsory recognition separately; compatible rings or large
+   finite patches establish neither.
+5. **Bound the design cycle:** one session, one explicit scheme, at most one
+   justified repair. Measure progress by an existence construction, a proved
+   recognition step or a scheme-level obstruction. If no concrete mechanism
+   emerges, record that design remains blocked; do not expand a catalogue.
+
 ## Pre-commit review completed 2026-10-25
 
 **Unresolved; zero live leads; no new research search started.** Reviewed all
