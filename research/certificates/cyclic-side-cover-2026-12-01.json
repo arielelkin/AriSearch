@@ -1,0 +1,119 @@
+{
+  "free-0-2743": [
+    {
+      "side_option_counts": [
+        3,
+        1,
+        4,
+        1,
+        1,
+        1
+      ],
+      "closing_endpoint_pairs": 0
+    },
+    {
+      "side_option_counts": [
+        4,
+        1,
+        4,
+        4,
+        3
+      ],
+      "closing_endpoint_pairs": 0
+    }
+  ],
+  "split asymmetric centrally symmetric hexagon": [
+    {
+      "side_option_counts": [
+        2,
+        1,
+        1,
+        2,
+        3
+      ],
+      "closing_endpoint_pairs": 1
+    },
+    {
+      "side_option_counts": [
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "closing_endpoint_pairs": 1
+    }
+  ],
+  "staggered sawtooth strip": [
+    {
+      "side_option_counts": [
+        3,
+        2,
+        6,
+        9,
+        12
+      ],
+      "closing_endpoint_pairs": 2
+    },
+    {
+      "side_option_counts": [
+        2,
+        3,
+        8,
+        2,
+        2,
+        3
+      ],
+      "closing_endpoint_pairs": 2
+    }
+  ],
+  "inversion-symmetric Voronoi cells": [
+    {
+      "side_option_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "closing_endpoint_pairs": 1
+    },
+    {
+      "side_option_counts": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "closing_endpoint_pairs": 1
+    }
+  ],
+  "transfer": [
+    {
+      "side_option_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "closing_endpoint_pairs": 1
+    },
+    {
+      "side_option_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "closing_endpoint_pairs": 1
+    }
+  ]
+}

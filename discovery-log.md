@@ -1,5 +1,94 @@
 # Current research state for two convex tiles
 
+## Overnight convex-pair search — 2026-12-01/02
+
+The run ended at 05:00 Madrid on 2 December. The unrestricted problem remains open.
+The [final Q6 classification](research/reviews/slot-034-q6-row10-and-triple-cut-hostile.md)
+settles the 45 saved pentagon–heptagon records: 39 cannot tile the plane and six
+have verified doubly periodic tilings. The ten records deferred by the whole-edge
+screen are included in the 39. The [allocation ledger](research/reviews/convex-pair-overnight-allocations-2026-12-01.md)
+records the decisions behind these and the earlier exclusions.
+
+To resume, set `p1 = p2 = L` and `q1 = 2L` in the proposed Q6 side cut.
+Solve for positive closed lengths outside the known periodic families, then test
+whether all four remote caps fit simultaneously. This proposed metric changes
+the equality that excluded the ten deferred records.
+
+The [arbitrary-overhang side test](research/lemmas/native-side-cover-with-arbitrary-overhangs-2026-12-01.md)
+excludes 13 of the fourteen earlier Smith pairs from any plane tiling.
+For the last pair, free-0-2743, the [cyclic endpoint test](research/searches/cyclic-side-cover-2026-12-01.py)
+finds zero ways to join the individual side covers around either polygon.
+Together these necessary tests exclude all fourteen earlier pairs from tiling. A separate [corner-charge calculation](research/searches/corner-charge-mixed-candidates-2026-12-01.md)
+rejected three of the thirteen without using lengths. Use these exact
+filters when building new connected patches.
+
+The [complete-corona rank audit](research/searches/voronoi-control-corona-ranks-2026-12-01.md)
+preserves a reference torus, even when angles vary, for unchanged indexed
+coronas from the two main Voronoi controls. For those two fixed *angle*
+words the [far-end compatibility theorem](research/lemmas/voronoi-angle-word-pair-neighbor-closure.md)
+gives a periodic escape at any tileable metric. Vary native angles and
+topology together to explore beyond these controls.
+
+## Smith heuristic transfer test — 2026-12-01
+
+**Retain the refined test; close the current candidate batch.** On
+three held-out periodic pairs, the refined growth worker reached 1.5
+diameters with both species buried on all four starts for two pairs.
+The standalone period search missed one mixed period, failing the
+first combined benchmark. A supplementary detector recovered that
+period directly from the blind-grown patches. After freezing the
+detector, a fresh four-tile two-hexagon control passed growth and
+period recovery on all four starts.
+
+All 14 original omission-resistant pairs then received the same four
+growth starts. All 56 exhausted sampled contacts; maximum clearance
+was 0.368 diameters. None qualifies for individual escalation.
+If generation resumes, require proposed junctions to coexist in a
+single demonstrated patch before growing the catalogue.
+[Criteria, exact controls, limitations and replay](research/discovery/smith-refinement-2026-12-01.md)
+
+## Smith-style discovery pilot — 2026-12-01
+
+**No live convex pair.** In an outline-only kite-mesh calibration, the Hat
+ranked first among 11 controls. It grew a 49-tile patch with a demonstrated
+disk radius of 2.006 tile diameters. Two one-kite additions also grew deeply,
+but the period hunter found repeating cells of six and four tiles.
+
+On 1,000 generated convex pairs, 126 passed the joint corner test and 14 of
+those failed both singleton tests. All 14 and eight baseline pairs received
+growth and period searches. The greatest demonstrated depth was 0.428 tile
+diameters. The same Cartesian growth engine reached only 0.880 even on the
+periodic house control. Improve growth on such controls before treating a
+shallow run as evidence against a geometry.
+[Report, patch galleries and replay](research/discovery/smith-pilot-2026-12-01.md)
+
+## Four-right design cycle — 2026-12-01
+
+**Closed for this design.** The November restart test asked whether the two
+ways of matching the ends of heptagon sides 3 and 5 could constrain choices
+on neighboring chains. With the original side lengths, the reversed match
+needs a corner flanked by two sides of length m. Neither tile has one.
+
+One repair sets c = m on the pentagon and heptagon. The
+[metric and four-tile patches](research/searches/p5q7-dual-endpoint-metric-2026-12-01.md)
+realize both endpoint orders exactly, with two interior-disjoint placements
+per order. The reversed order leaves a 104° gap at the next heptagon corner.
+No available corner fits it. More generally, completing the prescribed
+crosses on both sides of that order would require sides 1 and 3 of a single
+pentagon to share a vertex. The [port obstruction](research/searches/p5q7-dual-endpoint-angle-cycle-2026-12-01.md)
+holds for any metric retaining full-side contact and these two cross roles,
+including reflected placements.
+
+The proposed two-chain, two-cross patch therefore cannot exhibit both
+choices with the prescribed ports completed. For the exact repair, the
+[chain proof](research/searches/p5q7-dual-endpoint-chain-2026-12-01.md)
+shows that every plane tiling, if one exists, has a common nonzero translation.
+The [Sage check](research/searches/p5q7-dual-endpoint-metric-2026-12-01.sage)
+replays the metric, corner census and finite patches. Independent review
+checked the far-end obstruction and the passage from one periodic chain to
+a period of the whole tiling. The next design would need to change a port
+role or the contact topology. The unrestricted convex-pair problem remains open.
+
 ## Restart checkpoint — 2026-11-21
 
 **Unresolved.** No tested pair currently qualifies as a live aperiodic
@@ -3358,3 +3447,1525 @@ proportional; it was not completed. No full-registry pass is claimed.
 Only this log and four latest status reports were edited during this tidy.
 All research artifacts are preserved; no commit, push, reset or cleanup was
 performed.
+
+## Two disjoint flat hosts joined by one pentagon
+
+**Active exact patch experiment.** A convex P5 with native angles
+`(90,120,90,120,120)` supplies a right corner at each of two
+nonparallel host sides on distinct Q7 copies. The Q host lengths
+are `2(sqrt(3)-x/2)` and `2`, with rational positive `x` in the
+current sweep. The ratios are irrational. Reflecting the shared
+pentagon across each perpendicular arm supplies the other two
+right corners. This changed incidence avoids the single-right
+compulsory cap architecture and the whole-rail hypothesis.
+
+The first [exact sweep](research/searches/two-host-incommensurate-pentagon.sage)
+tested 17,556 prescribed flank words, found 56 positive closures,
+and verified all 56 five-tile patches. Each has a simultaneous
+nine-tile completion of the four prescribed corner gaps. Additional
+whole-plane local angle checks are stronger. The bounded corner
+growth found a seven-tile patch with no already formed gap below
+90° in 192 total visited nodes. A completed corner in the patch
+can be adjacent to an angular defect at a different vertex.
+The nine-tile evidence alone makes no extension claim.
+
+**Checkpoint.** The incoming first-arm variant changes the first
+host length to `sqrt(3)*x` and makes the two perpendicular seams
+meet at P1. It tested 8,124 flank words, found 56 exact five-tile
+seeds, and gave 55 prescribed nine-tile completions. Its checked
+growth reached eight tiles. In the two variants the compulsory
+sector trees closed in 192 and 524 nodes respectively, with zero
+open leaves and no budget cutoff. Thus no plane tiling can contain
+one of the enumerated seed patches. This does not exclude other
+patches of these shapes or unsampled metrics. A finite periodic
+assembly attack found no centrally symmetric convex carrier among
+1,404 witness subsets and recognized its rectangle control. These
+period results concern only the stated carrier test.
+
+[Exact domain and restart](research/searches/two-host-incommensurate-pentagon.md)
+includes the Sage replay and the [independent polyhedral witness check](research/reviews/two-host-incommensurate-pentagon-witness.sage).
+The three congruent sectors at the incoming variant's common seam
+tip force its angle to be 90° or 120° in any minimum-angle-90°
+extension. Retire the examined seeds. A changed construction can
+keep the 90°+90° host and design a second 75°+105° host with
+a nonreflected companion. Recompute the now-acute sector domains
+and require a common exact two-host patch before any larger sweep.
+No candidate meets the acceptance gates.
+
+### Asymmetric split at the second flat host
+
+The exact [asymmetric split experiment](research/searches/two-host-asymmetric-split.sage)
+uses a P5 with angles (90,135,75,105,135) and lengths
+(sqrt(3)/2,1,1,1,1/2). Its shifted copy supplies the 105° sector at
+the 75° corner. The two Q7 hosts have lengths sqrt(3) and 2.
+At the first Q host endpoint, two 135° pentagon corners already
+meet. The host must have angle 90° there in this palette, whose
+minimum is 75°. The initial obtuse endpoint premise therefore fails
+structurally. Enabling the right endpoint gave 30 exact five-tile
+placements through the first successful Q angle word, in 3,200
+metric trials (including repeated trial values). The compulsory
+sector search visited 68 nodes with no open leaves. No placement
+grew to six tiles while passing the angular gap test.
+The first witness had no centrally symmetric convex carrier among
+its 31 nonempty subsets. This tests that witness only.
+The [standalone witness check](research/reviews/two-host-asymmetric-split-witness.sage)
+retains the exact first placement. The asymmetric P5 itself tiles
+periodically. Its adjacent 75° and 105° corners straighten when
+two copies are joined by a half-turn about their common side's
+midpoint. The resulting centrally symmetric convex hexagon tiles
+by translations. This escape applies to every positive stretch
+of this P5 and every potential partner. Retain this P5 as an
+omission control. The original two-right-corner P5 has a different
+angle word and requires a separate analysis.
+
+### Inverse metric from four prescribed pentagon caps
+
+The [inverse metric sweep](research/searches/two-host-full-flank-inverse.sage)
+solves both polygons' vector closures with exact length constraints for
+the four prescribed pentagon caps. The first 18,000 distinct systems gave
+47 distinct five-tile seeds with disjoint hosts, and a one-cap overhang
+variant gave 14. In each variant some seeds admitted three prescribed
+caps individually. Every seed had a gap below 75° and none admitted all
+four caps together. Both system budgets bound these results. Next test an
+overhang on the seam between the 75° and 105° sectors themselves, which
+moves the first endpoint incidence and changes which gap is compulsory.
+
+#### Host seam overhang and pentagon-only period
+
+Overhangs on the asymmetric seam and two endpoint flanks gave 103
+distinct five-tile seeds and 66 labeled four-cap completions in a
+28,000-system prefix. The independently checked nine-tile witness
+closes both endpoints of both disjoint, incommensurate hosts. A
+60° gap remains between two reflected 150° corners at the first
+seam tip. This excludes all extensions of that incidence in a
+minimum-angle-75° palette. The 135° tip variant gave 12 angularly
+viable seeds and two nine-tile cap completions in 16,000 systems.
+All twelve compulsory trees closed at the five-tile root.
+
+The exact reversal attack yields a P-only period in both variants.
+Halfturn across the edge shared by the 75° and 105° corners gives
+a convex centrally symmetric hexagon, which tiles by translations.
+This escape holds at every strictly convex metric of the adjacent
+supplementary pentagon class. An independent checker confirms the
+nine-tile geometry and checks a period lattice over eight possible
+nonzero overlapping shifts for an exact 135°-tip metric.
+[Search, proof and replay](research/searches/two-host-full-flank-inverse.md).
+[Standalone witness verifier](research/reviews/two-host-overhang-caps-witness.sage).
+
+The changed premise places the two supplementary corners at P2 and
+P4, and excludes any other adjacent supplementary P corners. For a seam
+overhang the shorter seam tip must be at most 105°. In the first
+unfiltered separated-split template both far angles exceed 105°, so
+skip that template before solving metric systems. Restart from the
+separated split with the angular prefilter, and prioritize covering
+the seam tips together with the four host endpoints. Unrestricted
+plane existence and aperiodicity remain unresolved.
+
+The 6,000-system separated-split pass reached an exact five-tile seed
+passing the angular gap test with P=(90,120,75,150,105). A separate
+eight-tile partial completion closed three prescribed host endpoints.
+For the first angularly admissible seed the direct carrier test covered
+31 subsets, and the reversal test covered 58 assemblies with no carrier.
+The eight-tile partial patch has also passed the direct carrier test.
+The replay emits exact lengths and poses. These are interim witness
+results from the capped domain.
+
+```text
+mise exec -- conda run --no-capture-output -n arisearch env SEPARATED_SPLIT=1 SEAM_OVERHANG=1 FLANK_OVERHANG=0,2 FULL_FLANK_SYSTEMS=6000 sage research/searches/two-host-full-flank-inverse.sage
+```
+
+### Fivefold crowns with two side lengths
+
+The [regular pentagon and hexagon corona search](research/searches/regular-pentagon-two-length-hexagon-coronas.md) found two exact omission-resistant pairs passing the cyclic side test in its finite metric domain. Five congruent hexagons close around the regular pentagon in each pair. A subsequent exact sector search excluded both complete crown seeds from any plane tiling, allowing reflections and unrestricted contacts. The test only excludes those prescribed rings. Reconsider the construction if a different outer seam or a heterogeneous central corona supplies a positive extension.
+
+### Sliding T junctions in a mixed Voronoi hexagon dissection, 20:45 Madrid
+
+Clipping two triples of Voronoi sites to a regular hexagon gives two convex pentagons and four independent physical flips of the six-tile filling. Neither species can tile by itself, by exact corner sums. The original pair tiles periodically. Keeping the four T-junction split ratios fixed while deforming two adjacent fillings breaks one old seam but makes the cyclic side-cover test fail around P. Letting those ratios slide instead leaves three shape parameters including scale after restoring the P-to-P internal seam. [Construction and scoped exclusions](research/lemmas/voronoi-hexagon-seam-deformations-2026-12-01.md)
+
+In the Euclidean chart `(x,√3y)`, the new pentagons are P = [(1,3),(−45/17,3),(−18/17,6/17),(−1/34,1/102),(1,6/17)] and Q = [(6,0),(3,3),(18/17,3),(18/17,6/17),(99/17,−3/17)]. Both pass cyclic native-side reconciliation. The original six-tile pattern now gives a convex 120° hexagon with alternating side lengths 6 and 101/17. Such hexagons alone cannot tile: 120° excludes T junctions, while three incident corners cannot alternate the two lengths. An alternative regrouping could still yield a period. [Parent and exact two-parent assembly](research/certificates/voronoi-sliding-macro-seam-2026-12-01.json)
+
+A first 21-tile beam run produced a 60° exposed gap, smaller than every native angle. Starting again from the 12-tile double parent and pruning all currently uncovered angles produced a 23-tile patch with root clearance squared 1290172/1148175 in squared tile diameters. It has eight edge-surrounded tiles and seven whose whole geometric corner stars also close, including both species. Every remaining exposed gap has an admissible angle sum. This is a finite patch. Its extension to the plane and the existence of periodic regroupings are open. [Exact patch](research/certificates/voronoi-sliding-seam-angular-growth-2026-12-01.json) · [Growth and angular audit](research/searches/voronoi-sliding-seam-angular-growth-2026-12-01.py)
+
+**Sliding parent follow-up for the next review.** Independent local consistency testing reduced 134 directed side profiles to 27 and reports compulsory full P1–Q3 and P2–P3 reversed seams. The P2 neighbor is a 120° rotation about P3, giving a triple of P tiles; each P1 then determines its Q neighbor. If this forces disjoint six-tile parents in every tiling, the alternating-length parent obstruction closes the candidate, including the angularly admissible 23-tile patch. Exact arc enumeration and independent regrouping review are in progress. Constructive redirection: preserve competing interior seam assignments or a second true assembly before expanding the search.
+
+#### Six-site closure and rotated right arm
+
+The [fixed-site search](research/searches/two-host-separated-tip-closure.md)
+and [independent witness checker](research/reviews/two-host-separated-tip-witness.sage)
+verify an eight-tile patch closing three host endpoints and the reflected
+seam tip together, using three added pentagons for the four sites.
+The fourth host endpoint and the short asymmetric seam tip each have a
+90° gap with no fitting placement even in the five-tile seed. Exhaustive
+site joining for the three exact metrics found simultaneous closures
+of at most two, four and three sites respectively. The three largest
+witnesses gave no carrier in the stated subset and hull-edge reversal
+tests.
+
+The reflected prefix ended at 6,000 metric systems. All 225 distinct
+angular survivors failed a compulsory sector at the seed. The new
+rotated right companion uses the other right arm and replaces the
+reflected tip by an overhang. Its 4,500-system prefix with 450-system
+template caps found 77 angular seeds. Their compulsory trees exhausted
+124 nodes, reaching seven tiles, and the separate cap test reached
+eight. The first rotated metric can close either three host endpoints,
+or two host endpoints and the new right seam tip. It dead-ends at the
+same two 90° sites as the reflected metrics. These conclusions exclude
+the tested seed occurrences only.
+
+Restart at the short asymmetric seam before prescribing caps on all
+four flanks. In the retained templates its short far corner requires a
+90° filler at a straight host-side continuation. Force that filler
+first and test it jointly with the cap at the first Q0 endpoint. Change
+which arm is short or the angle of its far corner if both possible P0
+poses continue to overlap the seed. The search file retains all three
+exact metrics and the rotated sweep command. Plane existence and
+universal aperiodicity remain open.
+
+#### Short seam and Q0 cap solved before flank lengths
+
+The inverse-placement search produced a new exact 11-tile patch closing
+both seam tips and all four endpoints of two strictly disjoint Q hosts.
+It first joined the short-seam filler and Q0 cap, then solved the other
+placements. The pentagon angle word changed to (90,105,60,165,120) and the
+right companion uses the other right arm. This first complete witness
+still has the asymmetric companion arm short. The coordinate certificate
+is in [two-host-compulsory-sites.json](research/certificates/two-host-compulsory-sites.json).
+The scout reached it in 102 pose systems and 377 linear-programming nodes.
+Exact checks passed for pairwise separation and target coverage. Independent
+geometry, new short-arm alternatives and periodic escape tests follow.
+
+### Overnight research allocation, effective for the 21:03 Madrid review and later
+
+For every live branch state (1) the specific uncertainty the last cycle removed, with its supporting artifact or observation, (2) the cheapest discriminating experiment and the outcomes that would change the allocation, and (3) why spend the next cycle here or why hold/retire it. Finish with precisely one explicit allocation decision for the next 15 minutes. Identify the selected branch, what the primary Sol will do, what a pass and a failure trigger, and the opportunity cost. A whole-family exclusion earns credit when it retires future work. A construction earns credit when it survives a predecessor's failure. Candidate totals or patch sizes alone cannot earn another cycle. Include this decision in both the early direction file and the final handoff; update the decision if verification changes the evidence. The first handoff can be brief and may request a specific falsification check on the chosen branch.
+
+At the changeover, live experiments include the replacement two-host pentagon/heptagon contact, the competing notch fillers of the deformed pentagon dimer, and the three-length regular-pentagon crown that survived its predecessor’s base-contact obstruction. Check intervening artifacts for changes and retirements. The earlier forced alternating-parent pentagon pair and the complete two-length hexagon crowns are closed under their stated scopes.
+
+#### Two-host checkpoint, exposed-sector gate
+
+The independent [geometry audit](research/reviews/two-host-compulsory-sites-witness.sage)
+verified the 11-tile six-site witness and a 10-tile, five-site witness
+with the primary asymmetric arm short and its far angle 105°. Both
+bury four of the five root corners. Their normalized interior disk
+radii are 0.238758 and 0.106361. Each exact witness exposes a 15° sector,
+at Q0 vertex 6 and tile 6 vertex 2 respectively, against a minimum native
+angle of 60°. Retire both exact patch occurrences. The finite period
+tests found no cell. The only balanced patch subsets were (2,10) and
+(3,8), respectively. Neither had a verified vertex-difference basis.
+[Exact scope, coordinates, drawings, and replay](research/searches/two-host-compulsory-sites.md)
+
+The changed experiment maximizes the least side length and overhang
+and rejects exact witnesses with a boundary angle that cannot be
+filled. Its first retained seven-tile state closes the two compulsory
+sites simultaneously and passes that angular screen. P=(6,7,4,11,8),
+Q=(6,5,11,5,11,11,11) in units of 15°. Restart from
+[its exact coordinates](research/certificates/two-host-angulargate-sites.json)
+with COMPULSORY_ANGULAR=1, COMPULSORY_POSES=1700, COMPULSORY_LP=12.
+The next discriminating test is to close the remaining four sites
+while keeping all exposed sector sums admissible. Then check their
+actual filler poses and repeat the period attack if a patch survives.
+The balanced-metric scout is bounded and metric infeasibility remains
+unclassified. Plane existence and universal aperiodicity remain open.
+
+#### Compulsory Voronoi parent, algebraic dimer escape, and triad/tetrad shell
+
+Reciprocal native-side pruning forces P2 to reversed P3 and P1 to reversed Q3 at the explicit rational 6 versus 101/17 metric. These joins force a three-P ring with exactly three Q occupants. Every Q belongs to such a ring. This excludes the rational pair because its forced alternating hexagon cannot tile, despite the 23-tile patch with seven fully saturated native stars. [Independent exact pruning and reconstruction](research/searches/sliding-pentagon-reciprocal-covers-2026-12-01.py) · [Six- and 23-tile illustration](research/figures/voronoi-cross-seam-pentagons-2026-12-01.svg)
+
+One algebraic change makes the old root-P2 proof fail. Scale the original headings so P1 has length 2√21. With a in (0,6) and b=a/√3 the two sides P2 and P3 and the side Q0 now all have length 2a. For the four retained metrics, exact local pruning allows P2 to choose Q0 or reversed P3, while the P1/Q3 joint still forces a concave seven-sided dimer. Its only reflex angle is 240°. At a=3, exact successive-notch paths have counts 3, 7, 12, 14, 14, 14, 14 through seven steps, ending a path on first repetition. Pure threefold and fourfold cycles are the only closed words through that depth. [New metric, physical notch tests and exact coordinates](research/certificates/voronoi-resonant-dimer-2026-12-01.json) · [Path enumerator](research/searches/voronoi-mixed-notch-paths-2026-12-01.py)
+
+At a=(15−5√3)/2 the square hole inside the four-dimer cycle closes. The three-dimer H and four-dimer T have compatible short edges. Three T copies fit simultaneously around the three short H edges, producing a 15-dimer, 30-pentagon patch with all open corners angularly admissible. There are exactly two such nonoverlapping triples up to the fixed H pose. Requiring every other short edge on the three T copies to meet a short H edge forces nine further H copies, giving three exact overlap conflicts for either original triple. The stronger macro-level angle argument excludes every H in an H/T-only plane tiling. The short-edge endpoints cannot be overhung, all short edges must match whole, and the three short rays belonging to three convex 120° corners at a vertex cannot be paired. [Both shell configurations and forced overlaps](research/certificates/voronoi-regularized-mixed-macros-2026-12-01.json) · [Exact geometric replay](research/searches/voronoi-regularized-mixed-macros-2026-12-01.py)
+
+Retire the pure H/T route at this metric. The remaining discriminator for the native pair is whether a P2–Q0 dimer contact can persist through a second complete surrounding ring without resolving into a triad/tetrad layout or a known strip. One exact cross-macro extension or an obstruction covering those remaining mates would change the allocation.
+
+**Critical dimer regrouping.** Tuning the four-dimer cycle to close its central square creates exact three- and four-dimer macrotiles whose long and short contacts fit. The whole proposed macro system nevertheless fails: shortest sides must pair, three 120° macro corners cannot meet, and the fourfold parent alone forces a square lattice of incorrect covolume. [Proof and exact replay](research/lemmas/voronoi-triad-tetrad-shortest-sides.md). Retire this regrouping even with mixed or slid placements. A continuation on the native shapes needs an assembly outside both macro types.
+
+#### Replacement bridge and compulsory far-host endpoint
+
+The independently audited seven-tile restart is exact. It closes sites 1
+and 2 and has normalized root radius 0.11853036. The five-tile seed has
+a 90° short seam at site 1 and a 165° Q0 cap at site 2, so the restart
+changes the original two-right-cap premise. It still cannot extend:
+site 5 is a 90° fan on ray 12 at tile 0 vertex 1 and tile 4 vertex 4.
+The least angle is 60°, so one 90° corner is compulsory. The four reflected and unreflected
+90° poses of the two species all intersect tile 1 of the original seed.
+Adding tiles at the other sites cannot remove either collision.
+[Exact continuation](research/searches/two-host-bridge-continuation.sage)
+· [Coordinates](research/certificates/two-host-angulargate-sites.json)
+· [Audit drawing](research/certificates/two-host-angulargate-sites.svg).
+The bounded period attack tried 48 relative poses for each two-tile
+inventory and 127 patch subsets, with no verified cell.
+
+The priority is the true P4–Q(75°,90°) bridge, joining the two right
+caps before solving flank lengths. The scoped experiment keeps the
+original P word and caps Q angles at 150°. The 75° and 90° bridge
+ends force the five other Q angles to be 135°,150°,150°,150°,150°.
+[Inverse bridge search](research/searches/two-host-two-edge-bridge.sage).
+The seven-tile metric is retired. The periodic escape question for other
+metrics, plane existence and universal aperiodicity are open.
+
+**Bridge allocation decision.** [Exact replay and proof scope](research/searches/two-host-two-edge-bridge.md).
+All 266 systems at ceiling 150° fail strict metric feasibility by exact
+nonnegative row-space certificates before overlap testing. Retire that
+template domain. At ceiling 165° the first 70 systems also have exact
+certificates. Resume the changed ceiling with BRIDGE_ANGLE_CEILING=11
+and BRIDGE_POSES above 70, or skip this certified prefix. Allocate the
+next cycle solely to this changed bridge premise. A positive metric
+triggers flank closure, clearance and periodic escape checks. A full
+exclusion redirects the next decision to a different contact incidence.
+This defers crown growth and the native cross-macro dimer assembly.
+
+#### Three-length regular-pentagon crowns, reopened first ring
+
+The exact nearest-root corner-fan tree exhausts all four prescribed
+six-tile crown seeds after removing all fifteen prescribed outer poses.
+In certificate row order, the tree sizes are 22, 23, 18 and 131, with
+no cap or straight-compatible terminal leaf. Each selected sector
+forbids a straight contributor by its angle sum. This excludes every
+occurrence of each prescribed first ring at its own metric, including
+extensions by reflected tiles and partial contacts elsewhere.
+[Exact fan replay](research/searches/regular-pentagon-three-length-crown-fans.py)
+
+Removing four of the five crown contacts changes the outcome. The
+row-4 single-base branch reached 161 exact tiles and root clearance
+3.946041347 tile diameters. It does not contain the excluded first ring.
+The run stopped after checkpointing node 200 and did not exhaust the
+single-contact tree. The mixed translation-cell attack found no verified
+cell in 40 relative orientations and 11,904 vertex-difference bases
+for the selected small motifs. That finite search leaves other periods
+open. [Exact anchored poses](research/certificates/regular-pentagon-three-length-base-4.json)
+· [Search scopes and replay](research/searches/regular-pentagon-three-length-crown-fans.md)
+
+The prescribed-crown allocation is exhausted. For allocation review,
+the changed single-contact incidence is the positive restart. Its
+continuation needs an exact forced-frontier check before expanding
+the saved patch, and neither plane existence nor universal
+aperiodicity is established.
+
+**Row-4 frontier and translation audit.** The 161-tile patch has 85 P
+and 76 Q. Its five whole-side root neighbors are Q,Q,P,Q,Q, all
+buried. The exact audit confirms coverage of the old failure wedge and
+a compatible fan individually at each of 70 compulsory frontier gaps.
+All 26 signed short translations survive exact patch-overlap testing.
+This strongly redirects the next decision toward verifying a mixed
+quotient by folding the saved patch along two independent surviving
+vectors, before further growth. The small-motif negative result leaves
+this larger translation-cell opportunity open. The primary prescribed
+crown sweep is closed and the changed contact goes back to review.
+
+
+#### Reflected native dimer at the square-hole metric
+
+The slot-004 review retired the exact fourth crown pair after the
+[standalone mixed cell](research/counterexamples/regular-pentagon-fourth-crown-mixed-period-2026-12-01.md)
+established periodic coverage with 2P+2Q. The row-1–3 prescribed crown
+exclusions leave other incidences open. The 150° bridge template has 266
+certified failures, and the 70 systems at 165° remain a prefix.
+
+At the locked metric (a=(15-5\sqrt{3})/2), start with the reflected
+notch mate (B=(7,1,1)). The first exact successor sweep closed all six
+non-(B) successors by compulsory fans. The repeated-(B) successor
+remains open at a patch-size limit. The sweep branches on complete
+corner fans and allows partial side contacts. No successor returns to
+either original pose for this seed. The best current retained state
+has three gaps along the original dimers and two exposed root intervals.
+Prioritize those intervals before taking further forced additions on
+the remote strip frontier. [Exact search](research/searches/resonant-dimer-reflected-two-bank.py)
+· [Poses and terminal sectors](research/certificates/resonant-dimer-reflected-two-bank.json).
+
+
+**Verified periodic escape.** The root-first exact fan sweep found a
+10-dimer patch for the repeated reflected successor and an 11-dimer
+patch for the direct successor (9,0,2). Each buries both original
+dimers and their seam endpoints. This supersedes the first sweep as
+evidence about attainable two-bank interiors. An independent
+constituent-polygon audit checked both patches. The 10-dimer patch had
+zero conflicts in 74 axial translate checks, after coincident poses
+were identified. The 11-dimer patch had 18 ordered conflicts in 102
+checks. Folding the first patch along the glide-square translation
+and a transverse vector gives a four-dimer cell of covolume and area
+900. The standalone audit reconstructs the eight pentagons over
+`Q(sqrt(3))` and verifies all 48 ordered polygon translate tests
+remaining after exact projection separation.
+[Exact cell and coverage proof](research/counterexamples/resonant-dimer-reflected-plane-cell.md)
+· [Cell certificate](research/certificates/resonant-dimer-reflected-plane-cell.json)
+· [Both exact patches and terminal gaps](research/certificates/resonant-dimer-reflected-two-bank.json).
+
+The experiment resolves whether the reflected seed can have a
+two-sided interior and extend periodically at this metric. Retire
+the entire square-hole pair, including direct notch seeds, because
+one periodic tiling suffices. The exact restart state is the two
+certificates and standalone replay above. The locked allocation stops
+at the verified cell. No new branch is selected before review.
+The next allocation still has the row-1–3 replacement-contact and
+exceptional 165° bridge decisions available under their existing
+reopening criteria. The unrestricted convex-pair problem remains open.
+
+#### Row-1 regular-pentagon replacement contact
+
+The exact row-1 side-3 seed also closes a third whole unit seam, between
+Q side 4 and the second P, because both end at the same vertex. The
+locked search found a common 11-tile burial of the three original tiles
+and all seam endpoints after 10 fan-tree nodes. The retained branch uses
+corner contributors and allows split edges. The seed-adjacent boundary
+is empty. The native-coordinate replay verifies that none of the 22
+exposed boundary intervals meets a seed tile and all 12 patch sites
+on the seed have saturated incident sectors.
+[Search](research/searches/regular-pentagon-row-1-replacement.py) ·
+[Exact patch and exposed intervals](research/certificates/regular-pentagon-row-1-replacement.json)
+
+**Verified periodic escape.** The 11-tile patch gives three
+same-oriented displacement vectors up to sign. Their first tested
+independent pair has mixed area 2P+2Q. The first seed-containing
+four-tile quotient subset yields exact representatives 0,1,2,3.
+Independent reconstruction in `Q(zeta20)` checks all 26 ordered native
+polygon translate cases remaining after lattice-box separation and
+verifies the exact covolume equals 2P+2Q. The resulting plane tiling
+extends the original seed. Ten of the eleven buried patch tiles
+belong to this cell's periodic family. The hexagon at patch index 5
+has a different orientation. The [18-tile bounded continuation
+checkpoint](research/certificates/regular-pentagon-row-1-replacement-frontier.json)
+also gives the same seed-containing cell subset. Its separate
+nine-node forced-fan scout ended at an angular death. The retained
+plane witness settles the metric independently of that scout.
+
+The allocation resolves whether the row-1 replacement incidence can
+be buried and then occur in a periodic tiling. The cell retires the
+whole row-1 metric across seed choices. Earlier exploratory output
+with zero mixed-area bases used the row-4 areas. The row-1 exact
+replay supersedes that output. Restart from the
+[standalone cell and replay](research/counterexamples/regular-pentagon-row-1-replacement-cell.md)
+and [11-tile certificate](research/certificates/regular-pentagon-row-1-replacement.json).
+The locked allocation stops at the verified cell. Rows 2–3 still
+require replacement incidences, and exceptional 165° bridges retain
+their previous reopening criterion. The unrestricted problem is open.
+
+
+#### Row-2 regular-pentagon half-turn replacement
+
+**Verified periodic escape.** The positively oriented row-2 hexagon
+contacts the root on unit side 3 with Q3=P1 and Q4=P0. The half-turn
+pentagon shares P1P2. A second hexagon obtained by a half-turn across
+placed Q edge 1 completes a 2P+2Q translation cell. In order P,q,p',q',
+the basis is u=P3−q1 and v=P4−q'5. Its determinant is exactly the sum
+of the native tile areas. Independent replay checked all 34 ordered
+lattice shifts surviving closed projection-box separation and all 22
+directed quotient edges. The two hexagon edges of index 4 split.
+A 13-face patch covers the seed bounding rectangle enlarged by 1/10
+on each side and buries all three seed tiles and seam endpoints.
+
+The edge-0 motif exhausted 2,278 vertex-difference pairs with six
+area matches and zero packings. Its 108° gap at placed Q1 independently
+forces a pentagon that intersects p'. The edge-1 search stopped at its
+first witness after 840 pairs. Edges 2–5 were not needed and remain
+untested. The witness settles whether this replacement seed extends
+periodically. Retire the entire row-2 metric across all seed choices.
+
+Restart from the [exact cell and replay](research/counterexamples/regular-pentagon-row-2-half-turn-cell.md),
+[cell certificate](research/certificates/regular-pentagon-row-2-half-turn.json)
+and [collar certificate](research/certificates/regular-pentagon-row-2-half-turn-collar.json).
+The locked allocation ends at the verified cell. Row 3 and the
+exceptional 165° bridges retain their prior evidence and await review.
+The unrestricted convex-pair problem remains open.
+
+#### Row-3 regular-pentagon half-turn replacement
+
+The changed three-tile seed separates at row 3. Rotate positive Q by
+108° and glue its directed edge 3 from P1 to P0, then add the half-turn
+of P across edge 1. The trial edge-1 Q half-turn overlaps the second
+pentagon and the inherited basis misses the row-3 covolume. Edges 2
+and 3 also overlap the seed. Edges 0, 4 and 5 pack and have 2, 4 and 4
+legal native fans at the compulsory 90° wedge at placed q2, including
+reflections. Each admits the same explicit fifth tile
+$q_2+z^2(Q-Q_5)$, where $z=\exp(2\pi i/20)$.
+
+The six-motif test is exhausted. For the three legal four-tile motifs,
+6,568 pairs of vertex differences up to signs and swap gave 27 exact
+covolume matches. The independent replay verifies a common strict
+interior point at a lattice translate for every match. This resolves
+the bounded paired-half-turn cell test and leaves row 3 unretired.
+The prior exclusion of the five-Q crown and the status of the 165°
+bridges are unchanged. Any later row-3 allocation can restart at the
+three five-tile patches and test whether several compulsory fans
+coexist before proposing a larger periodic inventory.
+
+[Exact geometry, scope and replay](research/searches/regular-pentagon-row-3-half-turn.md)
+· [Certificate](research/certificates/regular-pentagon-row-3-half-turn.json)
+· [Independent checker](research/reviews/regular-pentagon-row-3-half-turn-check.py).
+
+**Superseding result on the four crown rows.** The independent slot-007 reviewer completed the alternative row-3 seed beyond the bounded four-tile search and exhibited an exact translation cell of four pentagons and four hexagons. [Eight-tile certificate and replay](research/reviews/slot-007-row-three-periodic-cell-hostile-2026-12-01.md). This retires the last of the four exact crown metrics across all contacts. The square-hole dimer also has a [periodic eight-pentagon tiling](research/reviews/slot-004-square-hole-glide-period-hostile-2026-12-01.md). Retain these as constructive controls. See the [15-minute allocation record](research/reviews/convex-pair-overnight-allocations-2026-12-01.md) for active experiments.
+
+
+#### Two-host P4/Q bridge at exceptional 165° alignment
+
+The exact angular audit resolves whether a facing ray for the locked
+P4/Q(75°,90°) bridge can require an extra perpendicular equality.
+Seven labelled P-seed choices have the short 90° gap. Only two
+actual P placements face the other 90° gap, with three first-seam
+variants. In each, site 1 is N0, site 2 is root P1 and the ray from
+site 1 has heading 16 in units of 15°. With z = exp(πi/12) and
+native pentagon lengths l_i, the displacement is z^16(l_1−l_4)
+by the pentagon closure equations. Both bridge orders and all
+allowed reflections give the longitudinal equation a+b=l_1−l_4.
+The split sectors meet on heading 21 or 23, according to order.
+
+The independent replay exhausts 2,835 labelled Q words with ceiling
+165° and all four second-host side indices. It reproduces 2,200
+angular attachments in each order and zero with independent
+perpendicular displacement. The original catalogue agrees and its
+native metric rows agree on 12 pose representatives. The slot stops
+at this empty exceptional domain, before any exceptional metric,
+seven-tile packing or period test. The 266 exclusions at 150° and
+the 70-system automatic prefix at 165° retain their existing scope.
+No metric is retired by this slot.
+
+The exact restart is the [facing table and native equations](research/searches/two-host-two-edge-bridge-exceptional.md)
+and [standalone replay](research/searches/two-host-two-edge-bridge-exceptional.py).
+Reopening an exceptional alignment requires a changed incidence
+with a perpendicular row outside the seed equalities. The other
+automatic 165° systems remain open at the metric and packing gates.
+No other branch was started during this allocation.
+
+
+#### Two-length regular-pentagon double contact at Q3
+
+**Exact incidence obstruction.** For case 0, put the hexagon Q in its
+native pose and place the unit pentagons at Q3+z^17 P and Q4+z^19 P,
+where z = exp(pi i/10). Q3 is saturated. The gaps at Q2 and Q4 begin
+on headings 11 and 5 and have angles 180° and 90°, respectively.
+All four Q4 poses pack. In the order (corner, handedness, rotation),
+they are (0,+,5), (0,−,10), (5,+,10), and (5,−,5).
+Each admits 20 geometrically distinct corner completions at Q2 in
+the same patch. Every one of these 80 six-tile patches leaves a
+seed-side midpoint exposed. The explicit witness in the review
+leaves the midpoints of Q sides 0 and 5 exposed.
+
+An independent native-coordinate replay exhausts the four Q4
+subtrees in 29, 8, 8, and 5 nodes in the order above. Each search
+constrains only gaps whose angle excludes a straight contributor.
+Every selected fan is forced in any plane extension. Each branch
+closes within the 1,200-node cap per subtree. This contradiction
+holds without prescribing a Q2 filler and therefore also covers every
+possible offset of a straight contributor at Q2. Both previous exact
+traversals replayed successfully with 25 and 43 nodes including the
+seed. No plane extension of this seed exists, so it admits no
+competing translation cell.
+
+This resolves the full-seam 144°+108°+108° contact only. The first
+two-length metric remains open. Restart from the
+[native poses, explicit patch, and proof](research/reviews/slot-009-two-length-double-pentagon-hostile-2026-12-01.md)
+and the [standalone projection and fan replay](research/reviews/regular-pentagon-two-length-double-contact-check.py).
+Replay with
+`mise exec -- conda run --no-capture-output -n arisearch python -B research/reviews/regular-pentagon-two-length-double-contact-check.py`.
+The other Q3 partitions, 144°+72° and 72°+72°+72°, await a later
+allocation. Stop at this verified exclusion under the locked allocation.
+
+
+#### Far endpoint of the native case-0 Q3 star
+
+**Case-0 metric retired as untileable.** Starting with native Q alone,
+two exact traversals generated the same 17 stars at the 144° vertex,
+including both hands of each Q contributor. The 16 new stars pack and
+saturate Q3. The last contributor in each of those fans covers the unit
+seam Q3–Q4, but at Q4 leaves 18° or 54° when it contributes 72° at Q3,
+and 36° or 126° when it contributes 144° there. Each Q4 gap is too
+small for a straight sector and admits no sum of native corners.
+This includes the long-side overhang, where the last tile already
+contributes a straight angle at Q4. The other seam endpoint Q2 was
+recorded and left unrestricted.
+
+The only other star is the predecessor's 108°+108° seed, with the
+same exact pentagon tile sets. Its independent projection replay
+closes all four subtrees in 50 nodes with zero open leaves. The
+alternative support-line replay completes in 43 nodes. Since a plane
+tiling containing any Q would have to complete its native Q3, and a
+P vertex cannot be completed in a pentagon-only tiling, the exact
+first two-length metric is excluded across all contacts. No star
+remained open or capped. No collar survived to a period test.
+
+This resolves whether another angle partition can save the first
+two-length metric. The conclusion follows from exhaustive local
+obstructions and applies to unrestricted plane tilings by these two
+shapes, including partial edges and reflections. The exact restart
+state is the [endpoint proof and replay instructions](research/lemmas/regular-pentagon-two-length-q3-endpoint-obstruction.md),
+[opposite-ray verifier](research/searches/regular-pentagon-two-length-q3-stars.py),
+[16 native-pose records](research/certificates/regular-pentagon-two-length-q3-stars.json),
+and [double-pentagon verifier](research/reviews/regular-pentagon-two-length-double-contact-check.py).
+The other two-length metric and the automatic 165° bridge retain
+their prior status for the next review. Slot 010 stops at full Q3
+exhaustion. The unrestricted convex-pair problem remains open.
+
+
+#### Short-flank incidence at the native case-1 Q1 star
+
+**Case-1 metric retired as untileable.** At the 162° vertex of the
+second metric, the vacant 198° sector forces a pentagon and a right
+corner of Q. The opposite-ray traversals agree on eight labelled
+stars, four geometric stars after the exact reflection
+(xmapsto Q_4+z^{18}ar x). This reflection exchanges Q0 and Q4.
+The two stars with P on the unit side have the same base pair as
+the predecessor after the half-turn (xmapsto1-x), verified as
+geometric sets. The predecessor and native-frame searches both take
+19 nodes. The native search has nine 36° dead leaves and no open or
+capped leaves, with all possible straight-contributor offsets left
+unrestricted.
+
+For P on short side 1, the common pose is (1+z^{15}P). The right
+corner's short flank ends at (1+bz^{15}) against that pentagon, or
+at (1-b) against the root hexagon. In both cases the 144° corner
+at the tip meets an actual 180° edge-interior sector, leaving 36°.
+The first star permits the exact five-tile packing obtained by adding
+(z^5P) and (Q_2+zP) to ((Q,1-Q,1+z^{15}P)). It fills both
+outer endpoints Q0 and Q2 simultaneously with the short-side
+overhang intact. Root side midpoints 3 and 4 remain exposed, and the
+36° obstruction persists. No extendible collar survives to a
+period test.
+
+This settles whether the short-side alternative saves the second
+metric. Every tiling using Q needs one of these four stars and the
+regular pentagon cannot tile alone. Both exact two-length metrics
+are now closed across unrestricted contacts. The automatic 165°
+bridge retains its 70-system infeasible prefix only and awaits
+review. Its restart condition is a positive exact (q=l_1-2l_4)
+and a simultaneous seven-tile packing. The unrestricted problem
+remains open.
+
+The exact restart for this closure is the [short-flank proof](research/lemmas/regular-pentagon-second-two-length-q1-obstruction.md),
+[dual-ray replay](research/searches/regular-pentagon-second-two-length-q1-stars.py),
+and [pose and terminal-gap certificate](research/certificates/regular-pentagon-second-two-length-q1-stars.json).
+Slot 011 stops at full Q1 exhaustion.
+
+
+#### Metric cone of the automatic 165° two-host bridge
+
+The locked positive-cone experiment recovered 2,200 native metric
+systems from 4,400 labelled placements. Each system lifts to both
+orders on the N0–P1 segment. For Q host sides 0 and h and bridge
+side j, impose the three separate rows q0=l0+l_c, qh=l2+l3 and
+qj=l1−2l4, with both prototype closures and all strict length and
+seam inequalities. The 1,248 systems with h=j keep both
+prescriptions. The exact generator recovered a normalized
+nonnegative row-space dual for every system, with zero positive
+metrics and zero undecided metric solves. The two crossed variants
+contribute 723 each and the reflected variant contributes 754.
+
+[Metric formulation and replay](research/searches/two-host-two-edge-bridge-automatic.md)
+· [Sparse exact duals](research/certificates/two-host-two-edge-bridge-automatic.json)
+· [Solver-free cyclotomic checker](research/reviews/two-host-two-edge-bridge-automatic-check.py).
+The parent angular replay recovered both orders and zero exceptional
+systems. The independent checker reconstructed the metric domain from
+scalar flank angles and verified every dual in Q(zeta24), with zero
+uncertified systems. P closure also gives strict signed projections
+excluding the companion-short crossed variant and all h=j systems.
+
+This resolves whether either order can realize the automatic 165°
+bridge in the locked two-host domain. The allocation stops at exact
+metric exclusion, before packing, straight-sector or period tests.
+There is no unresolved metric in this finite template. Restart
+from the replay and the three variant keys above. A fresh contact
+incidence or altered angle domain requires a new allocation. Both
+two-length closures and the four periodic three-length rows retain
+their decisions. The unrestricted convex-pair problem remains open.
+
+
+#### Fixed-heading metric of the row-3 two-fan patch
+
+Slot 013 recovered the five-face incidence from the actual native
+poses, including the single strict edge-interior incidence. The
+marked eight-face torus has 44 directed side covers and 48 positive
+intervals. With all 11 lengths released, the exact linear dimensions
+including scale are 2 for the local patch and 1 for the torus metric
+projection. The seam between face 3 side 1 and face 6 side 4 implies
+Q3 = P4, whereas the local seam between face 0 side 0 and face 1
+side 3 gives Q3 = P0. The
+[incidence replay](research/searches/row-three-fixed-heading-deformation.py)
+uses the old periods only to recover the marked incidence. The
+exact sample has P0 = 1 and P1 = 1 + 1/1000.
+
+**Verified periodic escape.** The exact sample preserves the seven
+seams, strict face-4 vertex in face-3 edge and both closed fan disks
+of radius 1/10. The independent check preserves these incidences
+along the segment from the old metric. At face 4 vertex 4 the
+unreflected 72° Q filler exposes an impossible 36° gap. The
+reflected filler grows along the certificate's six additions to
+eleven faces. Equal-pose displacements fold faces 0–4, 5, 7 and 10
+into a new four-P/four-Q torus with a reflected pentagon and two
+reflected hexagons. Its independent replay certifies all 60 ordered
+meeting-translate separation checks and exact area equality. The
+44 directed side covers have 48 opposite intervals.
+
+This resolves whether the sampled off-incidence perturbation
+escapes the periodic obstruction. At that metric the old cell is
+excluded by its full seam, and a different cell supplies a plane
+tiling of the same pair. The normalized line away from this sample
+and zero remains unclassified. Stop the locked allocation at the
+verified periodic escape. Restart from the
+[metric and search scope](research/searches/row-three-fixed-heading-deformation.md),
+[exact poses and periods](research/certificates/row-three-fixed-heading-deformation-cell.json),
+and [independent replay](research/reviews/row-three-fixed-heading-deformation-check.py).
+The unrestricted convex-pair problem remains open.
+
+
+#### Released far endpoint of the row-3 two-fan seam
+
+**Slot 014 decision.** Retire this shortened contact throughout the
+positive metric cone. With the other five full seams and old overhang
+retained, put $t=p_1$ and $\delta=1-p_3$ after normalizing $p_0=l_0=1$.
+Both polygon closures give $p_2=l_2=t+\phi\delta$,
+$p_4=\phi(t+\delta)+1-\phi$, and $l_4=\phi^2+\phi p_2$ with
+$\phi=(1+\sqrt5)/2$. The positive chamber has $t>0$, $0<\delta<1$,
+and $t+\delta>(\phi-1)/\phi$. Reconstruct the five native transforms
+and both added Q4 poses from the
+[geometry and replay instructions](research/searches/row-three-released-tip.md).
+Twenty exact affine separators certify packing for each of the two
+six-face patches across this chamber. At $t=1,\ \delta=1/1000$, both
+original fan disks have radius $1/10$ and either Q4 filler gives the
+new tip a disk of radius $1/4000$.
+
+Both hands are compulsory alternatives at the 72° gap. Along the host
+ray their flank lengths are $1$ and $l_4$, both longer than $\delta$.
+The 162° host tip therefore meets a filler edge interior and leaves a
+compulsory 18° gap for every metric in the chamber. Equality with a
+filler flank is outside the positive chamber. The
+[independent endpoint checker](research/reviews/row-three-released-tip-check.py)
+replays all sample far endpoints, both formal equality comparisons,
+and the 15 face-pair comparisons per hand, with zero
+observed equal-pose pairs. No compatible plane extension reaches a
+lattice test. The separate
+[hostile review](research/reviews/slot-014-row-three-shortened-seam-hostile-2026-12-01.md)
+replays both hands and proves the same obstruction directly, including
+the reverse $p_3>l_0$ contact. At $p_3=l_0$ the slot 013 rotated face-6
+period applies throughout its positive contact chamber.
+
+This settles whether releasing this endpoint saves the original
+angle word and the specified seed. For strict shortening, tilings
+from other incidences of these shape pairs remain unclassified.
+The locked slot stops at the full contact obstruction. The hostile
+review records a changed Q angle word as a future allocation
+candidate. The unrestricted convex-pair problem remains open.
+
+
+#### Changed angles at the released row-3 two-fan seam
+
+**Slot 015 decision.** Retire this strict shortened contact for
+Q angles $(90,108,162,144,72,144)$ and the same length words with
+changed Q closure. At $t=1,\delta=1/1000$ all four successive
+Q4 hand combinations give exact seven-face packings. Each covers
+the two original fan disks of radius $1/10$ and both successive
+tip disks of radius $1/4000$ in the same packing. This resolves
+the old host-tip uncertainty positively at the patch level.
+
+The new terminal obstruction is on ray 18 from the host tip.
+Both first-filler flanks along the host ray overrun the strict
+residual $\delta$ because $c>g>\delta$ and $1>\delta$. Each
+second filler shares the host's outward flank of length $b$.
+A shorter, equal, or longer filler flank leaves 36°, 54°, or
+18°, respectively. The 54° equality case uses the 162° host
+Q2 and the 144° filler corner. No native sector fits any of
+these gaps. This excludes every strict shortened realization
+of the prescribed incidence, irrespective of how a period
+cell would be assembled. The four sample patches also exhaust
+17,314 two-vector translation bases from opposing side
+endpoint alignments, with zero inventory-area matches.
+
+Restart from the [exact contact, proof, and finite domain](research/searches/row-three-changed-angle-two-fan.md)
+and [standalone native replay](research/reviews/row-three-changed-angle-two-fan-check.py).
+The changed-angle equality $\delta=0$, reverse order, and other
+contacts remain unclassified. Slot 015 closes at the complete
+scoped obstruction. There is no surviving branch of this
+allocation and the unrestricted convex-pair problem remains open.
+
+
+
+#### Full-seam Q2 star of the changed-angle pair
+
+**Slot 016 decision.** At $t=1,\ \delta=1/1000$, the prescribed
+native Q2/Q0/P2 full-seam star passes simultaneous disk coverage
+and has no plane extension. With $z=\exp(\pi i/10)$ and the center
+at zero, use native maps $w-Q_2$, $z^{19}\bar w$, and
+$z^{13}\overline{(w-P_2)}$. At the joints $B=bz^{14}$, $G=gz^5$,
+and $U=z^{19}$ the gaps are 108°, 108°, and 144°. The $12\times
+12\times8$ choices include both hands and the four double-Q4 fills.
+Of 1,152 choices, 1,140 cover radius-$1/4000$ disks at all four
+joints in the same packing. The other 12 overlap.
+
+The first ray checks leave 420 packings, grouped by unit filler
+Q3D, Q5D, Q5R in counts 144, 144, 132. The five other unit choices
+all force 18° or 36° on ray 15, with the exact two-corner seam
+equalities checked separately. Every surviving choice has a 72°
+gap from ray 3 to ray 7 at $X=z^{19}+z^3$. The two compulsory Q4
+hands at $X$ yield 588 overlaps and 252 seven-face packings, the
+latter with an additional radius-$1/4000$ disk at $X$. Every
+seven-face case leaves an 18° or 36° wedge. The two sectors
+that force each terminal gap already rule out an arbitrary plane
+extension, independent of the choices at $B$ and $G$.
+
+Restart from the [exact star, positive poses, terminal table and finite
+period scope](research/searches/row-three-changed-angle-q2-star.md)
+and [standalone native replay](research/reviews/row-three-changed-angle-q2-star-check.py).
+The bounded screen of six fixed inventories checks 25,654 bases
+from opposing side endpoint alignments and finds zero exact area
+matches. This resolves whether the locked full-seam triple can
+extend at the sample. The changed-angle equality, reverse shortened
+contact, and other stars remain outside the allocation. Slot 016
+closes at complete obstruction for the prescribed star. The
+unrestricted convex-pair problem remains open.
+
+**Overnight stop.** The 1–2 December session ended at its scheduled 05:00 Madrid cutoff.
+
+#### Compulsory Q2 star of the changed-angle pair
+
+**Slot 017, scoped exclusion.** At \(t=1,\delta=1/1000\) the
+changed-angle pair is untileable. The two cyclic orders, both native
+hands and six 108° corners give 48 labeled centered stars. The
+independent length-and-angle replay excludes 16 immediately, 28
+after one required fill and four after two. The 26 strictly signed
+affine comparisons and identically zero ties also certify
+\(0<\delta<z^3-z^7-1\) on \(t=1\). A tiling containing \(Q\) must
+have one of these stars. A \(P\)-only tiling cannot complete a 108°
+corner using 108° and 180° sectors.
+
+At the sample, 3,808 labeled packings cover the center and three
+first joints with radius-\(1/4000\) disks. Of these, 1,128 pass
+the first angular frontier check. Two surviving pentagon labels
+give the same physical incidence with the old unit seam shortened
+to \(1-\delta\). It replaces the 144° tip with two successive 72°
+tips. The second Q4 has flank 1 or \(c<b\) against \(b\), leaving
+36°. The 2,256 compulsory continuations give 1,176 overlaps and
+1,080 labeled seven-face packings with a fifth disk and a terminal
+angular obstruction. The fixed-inventory period screen has zero
+exact area matches among 75,632 bases across 18 labeled inventories
+(nine geometric inventories). The exclusion rests on the local
+flank proof.
+
+Restart from the [exact scope and proof](research/searches/row-three-compulsory-q2.md),
+[independent flank replay](research/reviews/row-three-compulsory-q2-flanks.py),
+[geometric replay](research/searches/row-three-compulsory-q2.py)
+and [exact representative poses](research/certificates/row-three-compulsory-q2-poses.json).
+There is no surviving frontier in this allocation. The changed-angle
+equality at \(\delta=0\) remains outside the certificate, with its
+merged-tip star the next discriminator if allocated. The upper
+endpoint of the comparison interval is also open. Slot 017 closes
+at complete exclusion of the sample. The unrestricted problem
+remains open.
+
+
+#### Row-three changed-angle flank equality
+
+**Slot 018, positive checkpoint.** At \(t=1,\delta=1/1000\), replacing
+\(Q[3]=1\) by \(Q[3]=g\) with exact reclosure makes the former
+\(36^\circ\) loss at \(Y\) a \(108^\circ\) gap. The short pentagon
+edge from \(G\) to \(Y\) has displacement \((1-\delta)z\).
+Its two endpoint labels denote one and the same pentagon, which
+closes both gaps in the same packing. The simultaneous labeled
+enumeration gives 576 eight-tile packings with seven covered disks.
+Of these, 288 pass the angle test at every vertex, representing
+21 geometric packings. The independent length-and-angle recursion
+eliminates 46 of 48 compulsory labeled \(Q_2\) seeds through depth
+four. The two labels left denote the same geometric seed. Further
+growth and a bounded period attack are in progress within this slot.
+
+[Exact native replay](research/searches/row-three-flank-equality.py) ·
+[Poses](research/certificates/row-three-flank-equality.json) ·
+[Independent recursion](research/reviews/row-three-flank-equality-recursion.py)
+
+**Slot 018 closure, verified periodic escape.** The most constrained
+next joint on the retained path is the (72^circ) gap starting on
+ray 12. Both hands pack and only (Q_4R@12) passes the subsequent
+angular test. Four growth rounds reach a twelve-tile patch with
+twelve covered disks. Its fixed-inventory endpoint-alignment screen
+has zero area matches among 20,910 bases.
+
+The nearby compulsory (Q_2) clusters give a different inventory.
+Fold their four rigid-motion copies using the translation of
+(Q_5D@15) and the square of the half-turn composed with the
+reflected partner. This gives a cell of four (P) and four (Q).
+Its area equals the lattice covolume and the independent verifier
+checks all 48 ordered potentially meeting translates. The planar
+lift contains every prescribed cluster face and independently
+certifies the seven closed disks. Thus the equality escapes the old
+angular obstruction and admits a doubly periodic tiling at the
+locked metric. The period is the stopping test for this allocation.
+
+Restart from the [exact cell construction](research/counterexamples/row-three-flank-equality-cell.md),
+[periods and representatives](research/certificates/row-three-flank-equality-cell.json),
+and [independent replay](research/reviews/row-three-flank-equality-cell-check.py).
+The result closes the sampled flank-equality candidate. The original
+changed-word equality, reversal, and free-(t) corner were deferred.
+The unrestricted problem remains open.
+
+
+#### Reversed row-three flank with (Q[3]=1)
+
+**Slot 019 decision.** At (t=1, delta=-1/1000), reversing the
+flank order creates the (72^circ) opening at (Y=X+gz^7).
+The exact five-face seed packs and covers radius-(1/4000) disks at
+(0,U,X). Closing (B,G,Z=U+cz^3) simultaneously gives 245 distinct
+eight-face packings with six covered disks. The angular check at all
+vertices leaves 63, in nine groups of seven. Every one retains
+the opening from ray 7 to 11 at (Y).
+
+Both compulsory (Q_4) hands at (Y) strictly overlap the central
+(Q_2D@5). On ray 7 both overrun (X+z^7), where the earlier
+(Q_4) corner leaves (36^circ) against the filler edge.
+On ray 11 the direct hand ends before (G) with a (36^circ)
+gap, while the reflected hand overruns (G) and overlaps the
+central hexagon there. Thus the reversed joint fails despite the
+simultaneous positive companion closures.
+
+The independent conservative recursion, retaining every possible
+straight-sector slide, eliminates 40, six, zero and two of the
+48 labeled (Q_2) stars at depths zero through three. The two
+late labels represent the same star. A pentagon-only tiling cannot
+complete a (108^circ) corner. This excludes the whole sample pair,
+and 25 exact signed affine comparisons certify the same exclusion
+for (lambda<delta<0), with
+(lambda=-4z^7+4z^6+z^5-4z^4+2z^3+2z-3) and
+(z=exp(pi i/10)). Thus no admissible extension reaches a period
+test. The sign chamber endpoints and more negative metrics are
+outside this certificate. The unrestricted problem remains open.
+
+Restart from the [scoped proof and replay](research/searches/row-three-reversed-flank.md),
+[exact poses and strict overlap witnesses](research/certificates/row-three-reversed-flank.json),
+and [independent flank recursion](research/reviews/row-three-reversed-flank-recursion.py).
+The first lost contact is the compulsory (Y) fill. The exact
+companion-closure representative remains in the certificate.
+
+
+#### Asymmetric pentagon against the exceptional unit-flank hexagon
+
+**Slot 020, sample excluded.** The exceptional \(t=1,c=1\) parent
+cell replays with exact area and 56 meeting-translate checks. Keeping
+that hexagon fixed and setting \(t=1001/1000\) preserves the full
+contacts at \(B=bz^{14}\) and \(G=gz^5\), and leaves a \(72^\circ\)
+gap at \(U=z^{19}\). Both native \(Q_4\) hands pack there. Their
+unit flank on ray 15 overruns the shorter \(Q_0R\) flank and forces
+an \(18^\circ\) vacancy from ray 14 at \(A=U+bz^{15}\).
+
+The independent directed-length census retains every straight-sector
+slide. It eliminates 46 of 48 labeled compulsory \(Q_2\) stars at the
+first endpoints and rejects the remaining \(P_2R\) and \(P_3D\) centers
+at the same compulsory \(U\) fill. The pentagon-only vertex equation
+has no solution. Across these two centers and the two \(U\) hands,
+all 576 labeled simultaneous six-tile packings at \(B,G,U\) cover
+four radius-\(1/4000\) disks. Eight explicit seven-tile extensions
+also close the overrun endpoint with a fifth disk. The \(18^\circ\)
+gap persists and the extensions add a \(36^\circ\) gap. The angular
+obstruction closes this exact sample before the period test.
+
+Restart from the [exact metric, poses and scoped proof](research/searches/row-three-exceptional-asymmetry.md),
+[geometric replay](research/searches/row-three-exceptional-asymmetry.py)
+and [independent 48-star replay](research/reviews/row-three-exceptional-asymmetry-flanks.py).
+No frontier survives within the locked allocation. Other asymmetric
+metrics require a separate decision and the unrestricted convex-pair
+problem remains unresolved.
+
+
+#### Changed row-three hexagon tip and compulsory Q5 flank
+
+**Slot 021, sample excluded.** For the new angle word \((8,6,6,7,4,9)\)
+and locked \(t=1001/1000\), exact closure gives
+\(b=-z^7+z^6-z^4+z^3\), \(g=1+b\), with \(0<b<1<g\).
+Both polygons have positive lengths and strict support.
+
+Both \(Q_4\) hands at \(U=z^2\) turn the former tip obstruction into
+fillable \(72^\circ\) gaps at \(A=U+bz^{18}\) and \(E=tU\).
+Placing the two fills together gives eight distinct six-face packings,
+each with four radius-\(1/4000\) disks. The old seed's other seam at
+\(B=bz^{14}\) has a \(90^\circ\) gap. Both hands at \(U\) also lose
+at their remote ends, with widths \(18^\circ\) and \(54^\circ\).
+
+Every normalized \(Q_5\) star needs \(Q_4,Q_3\) in one of two orders.
+In all eight labeled stars, the host's forward flank \(b\) ends at
+\(Q_0\) strictly inside the opposing length-1 or length-\(g\) edge.
+The resulting \(36^\circ\) gap excludes a tiling with \(Q\), with all
+straight edge sectors allowed. The pentagon-only vertex equation
+excludes omission of \(Q\). The sample has no surviving frontier and
+no period test is reached. Changing pentagon lengths alone cannot
+remove this flank obstruction. Reopening this mechanism requires a
+changed compulsory complement or reversal/equality of the short-flank
+comparison. No second branch was started.
+
+Restart from the [exact metric, poses and endpoint table](research/searches/row-three-changed-tip.md),
+[geometric replay](research/searches/row-three-changed-tip-patch.py)
+and [independent directed-flank replay](research/reviews/row-three-changed-tip-q5-flanks.py).
+The unrestricted convex-pair problem remains unresolved.
+
+#### Mixed-angle pentagon at the redesigned compulsory Q5 center
+
+**Slot 022 working checkpoint.** At the locked metric, exact reclosure
+gives positive edge lengths and strict support for both shapes. For
+the prescribed three-hexagon center the first endpoints are
+\(1,\ z^9/2,\ z^{13}\), with gaps \((14,6),(3,7),(10,7)\) in
+(start, width) units. The overhang on ray zero is \(1/1000\).
+\(P_2D@14\) at 1 matches both flanks. Every pair of seven-unit
+fillers at the tied ends extends this to a six-tile packing that covers
+four radius-\(1/4000\) disks and passes all exposed angular checks.
+The reverse pentagon hand leaves a width-2 gap.
+
+All 56 normalized labeled compulsory stars were checked. Ten pass
+the first angular checks, including four with the new 5+6 complement.
+The [exact geometry replay](research/searches/mixed-angle-q5-center.py)
+and [directed-length cross-check](research/reviews/mixed-angle-q5-flanks.py)
+retain the state. Growth and the competing period check are in progress.
+
+**Slot 022 closure, locked sample excluded.** Two exact replays
+eliminate the 56 compulsory Q5 stars in counts 46, 18, 6, 6, and 4
+at depths zero through four. Every eliminated branch has an
+impossible sector, and every expansion leaves straight-sector
+alternatives elsewhere open. In the four new 5+6 or 6+5 survivors,
+the first Q4 fill overruns P4 because \(0<v-e<1/2\). Both hands
+force a width-3 gap. The redesigned angular budget therefore
+permits the observed local cluster but fails to buy extension at
+this metric.
+
+The two deepest six-tile packings each still cover four closed
+disks. Their four forced children all fail. The bounded period
+attack on these two packings and the 16 simultaneous tied-end
+fills tests 362 repeated-motion bases. Zero satisfy the exact
+area condition. The sample exclusion rests on the local angular
+proof. For P-only, a width-6 corner needs two width-7 neighbors.
+At P1 the width-7 neighbor overruns the short edge \(e\) and
+leaves an unavailable width-4 sector at P2.
+
+The [scoped proof and replay](research/searches/mixed-angle-q5-center.md),
+[exact poses and terminal gaps](research/certificates/mixed-angle-q5-center.json),
+and [independent audit](research/reviews/mixed-angle-q5-center-review.md)
+preserve the restart state. No frontier survives. A future review
+of this mechanism would need a changed first-endpoint comparison
+or a changed forced complement. No second allocation was started.
+The unrestricted convex-pair problem remains unresolved.
+
+#### Equal pentagon flanks at the mixed-angle Q5 center
+
+**Slot 023 working checkpoint.** At the locked e=1/4 sample,
+exact closure gives positive strict convexity. In the prescribed
+Q5D/Q4D/Q3R star put P4D at C=z^13, P0D at D=C+a z^10, and
+fill the matched endpoint E=D+a z^15. Its sector is (12,7).
+All four native handed fillers at E admit simultaneous packings
+with the original joints at 1 and z^9/2. For each of the four
+fillers, all 40 labeled eight-face packings cover six closed
+radius-1/4000 disks and eight pass the angular checks at all
+exposed vertices. The old width-3 endpoint loss is removed.
+
+Independent directed-length recursion excludes all 56 compulsory
+Q5 stars at depths zero, one and two in counts 44, 10 and 2.
+Geometric recursion corroborates exclusion, reaching two
+six-face intermediate packings and no frontier after four fills.
+The geometry of the companion-joint obstruction and the bounded
+period screen of the enlarged positive patches are being checked.
+
+**Slot 023 closure, fixed sample excluded.** The 32 angularly
+viable eight-face patches use P1R or P2D at A=1. Each has a
+five-unit opening on the ray-14 side of A. Both P0 hands there
+give 64 nine-face packings with seven covered disks, each with
+an impossible sector. For P1R the new P0 overruns the Q5 flank
+because \(1/2-a<a\), leaving one unit. For P2D it overruns P4
+because \(u<a\), leaving three units. The seam at E is therefore
+repaired locally, while the independent companion joint fails.
+Changing one of those directed comparisons, or changing the
+compulsory angular complement at A, is the concrete discriminator
+for any later redesign. This turn tested only \(e=1/4\).
+
+The directed check eliminated all 56 stars, including the other
+5+6 survivor, with every straight-sector alternative retained.
+The geometric search also has no frontier. The length-independent
+P-only corner count excludes omission of Q. The bounded attack
+on the 32 eight-face and two deepest six-face patches rejects
+all 1,544 repeated-motion lattice-basis trials and all 326
+full-patch straight-strip trials by exact area. The separate
+replay agrees on both counts. No candidate survives this metric.
+
+Restart from the [exact metric and endpoint tables](research/searches/mixed-angle-matched-pentagon-flank.md),
+[geometric certificate](research/certificates/mixed-angle-matched-pentagon-flank.json),
+and [replay audit](research/reviews/mixed-angle-matched-pentagon-flank-review.md).
+The allocation stopping test is met. The unrestricted problem
+remains unresolved.
+
+#### Quarter-side equality at the mixed-angle Q5 center
+
+**Slot 024 working checkpoint.** For shared side \(b=1/4\), exact
+closure of \(P=(a,e,b,a,a)\) and \(Q=(x,y,1,1,b,1+e)\) gives
+positive lengths and strict supports. At the prescribed star, eight
+of the sixteen simultaneous \((B,E)\) choices pack and pass all
+exposed-angle checks. At \(W=1+bz^{14}\), both hands of \(P_0\)
+pack and close a seventh disk. At the tied endpoint
+\(S=W+az^{13}\), the reflected hand leaves three units. The direct
+hand leaves four units and both hands of its actual \(Q_4\) fill
+pack and close an eighth disk. Their far ends expose one unit at
+\(S+bz^{13}\) or \(S+bz^{17}\), respectively. The other tied
+endpoint \(T=W+az^{18}\) admits 64 angle-eligible ten-face
+packings with eight covered disks. Closing \(S\) and \(T\)
+together gives 136 eleven-face packings with nine disks and an
+impossible exposed sector in every case.
+
+All 56 normalized compulsory stars fail in a separate directed
+endpoint replay. Geometric growth also exhausted its roots by four
+additions, preserving any straight-sector alternatives until a
+finite compulsory move ruled the branch out. The bounded attack on
+the 82 specified angle-eligible patches and the certificate checks
+are in progress. Restart from the
+[geometric experiment](research/searches/mixed-angle-quarter-side-two-seams.py)
+and [directed-length and support replay](research/reviews/mixed-angle-quarter-side-two-seams-check.py).
+
+**Slot 024 closure, fixed quarter-side sample excluded.** The
+length equality is at \(T\), and the opposite endpoint \(S\) lies
+inside the continuing flank. This resolves whether the old overrun
+was the only obstruction. It was sufficient to create a new covered
+joint at \(T\) in the same patch as \(E\), while the other endpoint
+still forces a forbidden sector after every compulsory continuation.
+The directed first-loss counts are 39, 15, 1, 1, and the geometric
+recursion also gives an empty frontier. The length-independent P-only
+corner count excludes omission of Q. The finite repeated-motion attack
+on 82 specified patches rejects 17,613 vector pairs and 1,606
+straight-strip trials by exact area. No period candidate reaches the
+meeting-translate stage.
+
+Restart from the [exact metric and replay](research/searches/mixed-angle-quarter-side-two-seams.md),
+[poses, disks and forced gaps](research/certificates/mixed-angle-quarter-side-two-seams.json),
+and [audit](research/reviews/mixed-angle-quarter-side-two-seams-review.md).
+No frontier survives at this metric. A successor in this mechanism
+would need to change the continuing ray-13 flank comparison or its
+compulsory angular complement. This allocation leaves other metrics
+and the different two-host incidence deferred. The unrestricted
+convex-pair problem remains unresolved.
+
+#### Changed-angle two-host pentagon/heptagon packing
+
+**Slot 025 checkpoint.** Exact reconstruction matches each ordered vertex
+of the seven-tile 90°/165° restart, the numbered sites and the two
+filler isometries. With Q=(6,7,11,5,11,11,9), the reflected P0 and Q0
+caps each close sites 1, 2 and 5 in an exact simultaneous packing.
+The first samples have forbidden exposed sectors. The next experiment
+enforces directed length comparisons at shared rays before solving.
+A completion of the width-9 gap at site 3 spends two of the available
+5/7/9 corners at a star without an 11, whether the gap is filled by
+9 or by 4 and 5. The equal charge count therefore excludes this seed
+from every rank-two periodic tiling. Its zero-density version leaves
+isolated or line-supported defects undecided.
+
+**Slot 025 closure, fixed incidence excluded for every positive metric.**
+The far-cap collision was reparable in both reflected hands in a
+geometric packing, and four exact nine-tile samples also cover site 3.
+All seven retained samples have forbidden exposed gaps. Both direct
+hands collide with tile 1 for all metrics. The reflected Q0 hand
+either collides with tile 1 or leaves a three-unit opening. The
+reflected P0 hand survives this particular comparison, and the branch
+then closes at site 3 independently of that hand or of the metric.
+
+Site 3 has width 9 with a width-11 tip at the far end of each boundary
+flank. The complete fills (9), (4,5), and (5,4) each force an opposed
+11/11 flank, giving one unit at a strict overhang or two units at
+equality. This proves exclusion already for the five-tile incidence,
+with unrestricted contacts. The saturation count also excludes
+Q-only tilings and any rank-two periodic occurrence of the seed,
+while zero areal defect density alone leaves isolated and line
+defects open. On the two selected exact metrics, the bounded attack
+found no cell among the three prescribed star words, the patch
+subsets, endpoint-anchored two-tile motifs, repeated-motion bases or
+straight-strip shifts.
+
+There is no frontier for this incidence. A future review would need
+a new site-3 boundary tip or a changed angular completion. No second
+allocation was started. Restart at the [exact experiment and proof
+scope](research/searches/two-host-changed-angle.md), [seven
+certified packings](research/certificates/two-host-changed-angle.json)
+and [independent replay](research/reviews/two-host-changed-angle-review.md).
+The unrestricted convex-pair problem remains unresolved.
+
+#### Charge-saturated Q6 corona of the changed pair
+
+**Slot 026 checkpoint.** All 32 normalized stars fail an outer
+seam completion at each of metrics 6 and 3, with the full 12-sector
+alphabet. Free native closure with the host equations removed
+produced a seven-face simultaneous collar with four buried disks.
+Its next joint (tile 1 P4) requires a P2. The reflected hand
+forces an 11/11 flank, and the direct hand requires q3=p3+p1.
+On that tie there is an exact eight-face packing with five
+buried disks and no angularly forbidden exterior fan. Native
+closure and the selected comparisons plus the tie leave one
+scale degree of freedom. At tile 1 P0 the width-6 sector on
+ray 20 has four native fills, all overlapping. This closes the
+selected labeled comparison branch. Other free collars, including
+the other comparison regions at the same root, remain open.
+The finite period attacks at the two free samples found no cell.
+The Table 2 filter detects a reflected Type 2 P-only gate,
+p1=p3, at both free samples. No exact P-only cell was constructed.
+The defect count supplies large saturated disks and only guarantees
+a saturated limit, with P-only limits handled separately.
+
+Restart at the [exact experiment](research/searches/changed-angle-q6-corona.md),
+[free root comparisons](research/certificates/changed-angle-q6-free-roots.json),
+[collar and selected outgoing equalities](research/certificates/changed-angle-q6-free-collar.json),
+[tied eight-face packing](research/certificates/changed-angle-q6-tied-collar.json),
+and [algebraic-real replay](research/reviews/changed-angle-q6-corona-check.sage).
+The allocation leaves the unrestricted problem unresolved.
+
+**Slot 027 checkpoint, doubly saturated off-locus collar found.** With
+both corner inventories imposed, the saved eight-face core fails at tile
+1 P0: the existing (6,12) sectors leave only (6), and (6,6,12) is
+charge-positive. The new free-metric search retained 20 of the 44 saved
+root regions and obtained 45 exact simultaneous collars outside all three
+P-only loci. At the prescribed root (0,1,2,-1,+1) with all three ties,
+eight labeled comparison combinations yielded such packings. The first
+six-face collar closes a fifth joint by adding direct Q3 with rotation
+13 on a ray-2 gap of width 5 against (8,11). The new seven-face patch
+passes every exposed two-charge test. The reflected Q3 is also a packing
+but exposes two forbidden sectors. One-joint growth at the retained
+samples produced 15 angle-eligible extensions, each with five buried
+disks. The finite mixed-cell, repeated-motion and strip attacks on the
+first three extensions found no exact period. Independent reconstruction
+and the exact handoff are in progress.
+
+The restart objects are the [simultaneous comparison and collar
+certificate](research/certificates/changed-angle-q6-double-charge.json)
+and the [one-joint extension and period
+certificate](research/certificates/changed-angle-q6-double-charge-growth.json).
+
+**Slot 027 closure, scoped pass.** The independent algebraic-real
+replay agrees on the two charges, all 377 labeled comparison
+decisions, the old tile 1 P0 obstruction, the 45 initial packings,
+and the 15 one-joint extensions. Eight extensions have five buried
+disks and seven have six. In entry 4 of the prescribed root, direct
+Q4 at rotation 13 simultaneously closes (6,7,11) at tile 1 P0 and
+(5,8,11) at tile 1 P4. Its two anchored placements agree by the
+retained tie q3=p4. This resolves whether the new inventory filter
+still permits a joint extension off all three P-only loci.
+
+Use entry 4 of the
+[growth certificate](research/certificates/changed-angle-q6-double-charge-growth.json)
+as the restart. Tile 2 Q4 and tile 4 P0 share an exposed (11,6)
+joint with gap (ray 8, width 7). Continuing at that joint and closing
+the remaining exposed fans at a common metric are open. The finite
+period attacks at seeds 0, 1 and 4 leave general rank-one periods and
+larger cells open. The [experiment notes](research/searches/changed-angle-q6-double-charge.md)
+give exact replay and scope. No second mechanism was started.
+
+The independent charge, comparison and geometry replay completed.
+The separate optional period replay had yet to finish at checkpoint.
+The main exact finite period run completed.
+
+**Slot 028 checkpoint, adjacent interior pair.** Exact support tests at
+growth seed 4 certify the five sides of tile 1. Of the four initial
+width-7 poses, reflected P1 at rotation 20 is the only one with
+every exposed star admitting a doubly saturated angular completion.
+Direct Q6 at rotation 12 closes the nearby (4,11) joint and is the
+same copy as the direct Q5 fill at (4 P1, 7 P0). Its side with tile 4
+covers the last open side of that pentagon, which shares its entire
+P3 side with tile 1 P3. Full contact replay and the finite repeated
+motion and strip attack are in progress.
+
+**Slot 028 closure, scoped pass.** At the seed-4 metric, reflected
+P1 and direct Q6 produce a verified nine-face packing with two
+adjacent whole interior pentagons, tiles 1 and 4. Every interval of
+each boundary has an opposite support, and at every subdivision
+endpoint a complete fan covers a disk. Their P3 sides coincide in
+full. The two anchors for the last heptagon are linked by q5=p1.
+The other end of its Q6 side ties at tile 6 Q1 by q6=q1. The
+independent algebraic-real audit reconstructed all four initial
+poses and all 18 outgoing trials, including collisions, exposed
+stars and contact subdivisions. This resolves whether the off-locus
+corona can enclose a second tile at its unchanged metric.
+
+The finite attack on the nine-face patch tests 144 relative poses,
+511 face subsets, 78 repeated-motion bases and 13 folded straight
+bands. No cell is found in that domain. No slides occur in the
+three completed joint enumerations. Plane extension and general
+periods remain open. Restart from the
+[exact nine-face patch](research/certificates/changed-angle-q6-adjacent-interiors.json)
+at tile 6 Q1 = tile 8 Q0, with (6,7) and a width-11 opening on
+ray 1. See the [experiment and replay](research/searches/changed-angle-q6-adjacent-interiors.md)
+and [independent verifier](research/reviews/changed-angle-q6-adjacent-interiors-check.sage).
+No second allocation was started.
+
+The independent replay also verified all 78 repeated-motion area
+tests and 13 band area tests, and confirmed the 23 balanced subsets.
+
+**Slot 029 checkpoint, directed P3 repeat.** The seed-4 half-turn mate
+and the reflected P3 at the ray-1 width-11 opening both give ten-face
+packings with all exposed fans admitting doubly saturated completions.
+All six heptagon poses give forbidden outgoing fans. The two full P3
+mates across tile 7 both overlap fixed tile 8, including tile 4+v.
+The bare dimer copies at step v pack, but two neighboring width-11
+fans each select the same pose of direct Q4 translated by v; those
+heptagons overlap. An initial enumeration finds the same unique fill
+even with the unsaturated angle alphabet. The finite proof domain,
+quotient boundary check and independent replay are being hardened in
+[the directed-repeat search](research/searches/changed-angle-q6-directed-repeat.sage).
+
+**Slot 029 closure, exact scoped obstruction.** Put (D=(P_1,P_4))
+and (v=P_7[0]-P_1[0]) at the saved seed-4 metric. The six
+pentagons in (D-v,D,D+v) pack. At (P_1[0]) and its translate
+by (v), the (6,7) fan leaves ray 3 with width 11. Both hands
+and all five unrestricted angle words give 40 native trials per
+anchor, with no side-interior contribution possible in the
+opening. Each anchor forces direct Q4 at rotation 13. The two
+copies are (P_6) and (P_6+v), and exact clipping gives a
+point strictly inside both. This excludes the three-dimer
+configuration in any seed-4 tiling, independently of saturation
+or translation symmetry.
+
+The direct half-turn mate and reflected P3 both preserve the
+certified interiors of 1 and 4 and pass all doubly saturated
+fan tests. Neither permits either full P3 mate at tile 7
+(blocked by tile 8) or at tile 3 (blocked by tile 0). The
+projection bounds are 5 for the full motifs and 2 for the
+bare dimer. After eliminating identical faces, the original
+motif has 12 positive-area overlaps at step (v). The bare
+chain packs and has two three-edge exposed quotient cycles,
+with windings −1 and +1 and no bounded holes. No tested single
+bank mate matches under translation, reflection or glide with
+linear part preserving the (v)-axis. The local forced clash
+also rules out using staggered pieces to complete that chain.
+
+The [replay notes](research/searches/changed-angle-q6-directed-repeat.md),
+[exact certificate](research/certificates/changed-angle-q6-directed-repeat.json)
+and [independent clipping verifier](research/reviews/changed-angle-q6-directed-repeat-check.sage)
+retain both ten-face completions, every native forcing decision
+and the quotient comparison. Both exact commands completed.
+The obstruction is specific to the tested displacement and
+dimer placement. Either ten-face packing is available for
+future work with a changed repeat premise. Other contacts,
+plane tilability and general periods remain open. No second
+allocation was started.
+
+**Slot 030 checkpoint, transverse P4 tips.** Exact algebraic-real
+clipping finds all four paired P2 hand choices pack against each of
+the nine-face parent and the two ten-face seam fills. At the saved
+metric both hands already leave an unrestricted width-1 gap at each
+host P3. A reflected P2 also leaves a width-5 gap at its P1 against
+a heptagon side, allowed by ordinary angles and excluded by charge.
+Testing the opposite endpoint of each shared ray will determine
+whether the geometric obstruction requires these sample comparisons.
+
+**Slot 030 closure, intrinsic transverse obstruction.** Tile 3 P4
+against tile 0 Q4 and tile 7 P4 against tile 8 Q4 have an (8,12)
+fan. Both native P2 hands pack at either tip, singly and in all four
+pairs, against each of the three parents. At the saved metric both
+hands leave width 1 at each host P3. At the other contact the direct
+hand leaves another width-1 gap, while the reflected hand leaves
+an ordinary width-5 completion that fails only the charge filter.
+
+The mechanism is independent of the metric comparisons. The new
+P3 flank must face either the host P3 flank or the heptagon Q4
+flank. Each pairing has width 11 at both far tips. Reversing the
+length order moves the width-1 gap to the opposite end, and a tie
+leaves width 2. Twelve verified metrics realize all three signs
+of each tested comparison individually with the same nine-face
+contact incidences. The hostile review also excludes the cases
+where the parent Q4 overhang vanishes or reverses. Thus the
+two-face aligned P0/Q5 incidence is dead for this native pair,
+including all seed-4 parents and both ten-face completions. No
+slide can fill a decisive gap. Slides in other outgoing fans
+remain unexamined and cannot affect the obstruction.
+
+The targeted period attack on the paired packings completed
+6,206 basis tests and 226 straight-band tests involving newly
+available native motions. None passes area equality. This is a
+finite domain, and plane tilability of the pair remains open.
+The [replay notes](research/searches/changed-angle-q6-transverse-tips.md),
+[exact tip certificate](research/certificates/changed-angle-q6-transverse-tips.json),
+[metric witnesses](research/certificates/changed-angle-q6-transverse-metric.json),
+[algebraic-real replay](research/reviews/changed-angle-q6-transverse-tips-check.sage)
+and [hostile review](research/reviews/slot-030-q6-transverse-contact-hostile.md)
+record the decision and the two minimal directed contacts.
+
+For a new allocation, the hostile review identifies growth seed 15,
+child 0, which lacks this aligned P0/Q5 contact. The exact restart
+candidate is tile 0 Q4 = tile 3 Q6 there, widths (11,9) with gap
+(ray 1, width 4), in
+[the growth certificate](research/certificates/changed-angle-q6-double-charge-growth.json).
+Its P2 far endpoints remain to be tested. No second allocation
+was started.
+
+#### Tied endpoints of the seed-15 Q4/Q6 joint
+
+**Slot 031 checkpoint.** Both P2 hands pack against all seven faces.
+The reflected P2 leaves a width-1 sector at its P3 against the
+interior of tile 3 side 5. For the direct hand, exact ties put P3 at
+tile 0 Q3 and P1 at tile 3 Q5. Ordinary endpoint words are
+((4,4),(8)) on ray 18 and ((6)) on ray 0, with no slide or
+charge exclusions. Five of six first-endpoint placements expose a
+width-1 sector at tile 0 Q2. Both reflected second-endpoint
+placements expose a width-1 sector at tile 3 Q4. The two ten-face
+survivors end in direct P4 at rotation 0 and either direct P0 or
+direct Q0 at rotation 0. Tile 7 has complete support on sides 0–3.
+Its whole side 4 is exposed between tile 8 P3 and tile 9 corner 1.
+The [exact replay](research/searches/changed-angle-q6-seed15-collar.sage)
+and [certificate](research/certificates/changed-angle-q6-seed15-collar.json)
+retain both packings. The next test is to close that exposed side.
+
+**Seed-15 incidence recheck.** The ten-face P0 finish recreates slot
+030's forbidden alignment between tile 9 P0 and tile 3 Q5.
+The Q0 finish avoids it. From that finish, adding direct Q3
+at rotation 12 on tile 7 P4 closes all five sides of tile 7,
+with full disks at each corner. The 11-face packing folds to an
+eight-representative translational cell in the exact search.
+Independent torus clipping and area verification are in progress.
+
+**Slot 031 closure, collar and periodic escape.** The Q0 completion
+encloses tile 7 with the direct Q3 cap at rotation 12 on tile 7 P4.
+In native side order its opposing supports are ((9,0),(3,5),(0,3),
+(8,3),(10,2)). Independent algebraic-real clipping verifies both
+P2 hands, all 24 endpoint products, the five boundary disks of the
+enclosed tile, and absence of the slot-030 incidence in the
+eleven-face patch. The ordinary and charge-filtered classes at the
+compulsory joints coincide.
+
+The two ten-face motions supplied 181 basis and 26 band tests in
+total with no cell in that bounded domain. The first basis tested
+for the eleven-face patch gives an exact translational torus
+with four pentagons and four heptagons. Its two basis vectors are
+differences of offsets of native half-turns. The independent replay
+verifies the eight source classes, area 1 in lattice coordinates
+and 113 zero-area intersection clips. The saved metric is retired
+as an aperiodicity candidate. Plane tilability at this metric follows
+from the cell. The general target remains unresolved.
+
+The exact restart is the eleven-face Q0 collar and its cell in the
+[certificate](research/certificates/changed-angle-q6-seed15-collar.json).
+The [replay notes](research/searches/changed-angle-q6-seed15-collar.md),
+[periodic witness](research/counterexamples/changed-angle-q6-seed15-periodic-cell.md)
+and [falsification review](research/reviews/slot-031-q6-seed15-collar-hostile.md)
+record both the enclosure and the failure of forced aperiodicity.
+For a future allocation, the question is whether varying the length
+ties or changing the torus incidence preserves a positive collar
+with a genuinely different periodicity outcome. The sampled result
+does not classify neighboring metrics. No second branch was started.
+
+#### Seed-37 Q3/Q2 joint outside the seed-15 period family
+
+**Slot 032 checkpoint.** At seed 37, child 0, all six unrestricted
+fills of tile 5 Q3 = tile 6 Q2 pack. Five leave a width-1 gap on
+ray 1. The reflected P4 at rotation 19 survives with exact ties
+p3 = q1 and p4 = q3. Three of the four width-6 endpoint poses
+and both pentagon width-7 poses give six ten-face packings after
+checking ordinary angles.
+
+The exact search found a thirteen-face packing with all five
+sides of tile 7 opposed and full disks at the cut points.
+Its five supporting sides are ((9,0),(10,1),(8,0),(6,1),(5,3)).
+The bounded motion search supplied 68 shifts, 2,278 lattice bases
+and 68 straight bands. No verified cell was found. The
+[certificate](research/certificates/changed-angle-q6-seed37-joint.json)
+and [search](research/searches/changed-angle-q6-seed37-joint.sage)
+retain the placement sequence, comparisons and trace. Independent
+enclosure and period checks are in progress. The enclosure includes
+positive charge, so its status in the doubly saturated subclass
+must be tracked separately from the geometry.
+
+**Slot 032 closure.** The independent algebraic-real replay confirmed
+all six joint poses, all sixteen endpoint products and the enclosing
+thirteen-face packing. At the saved order q1 = p3 < p4 = q3 < p2 < p1
+each lost pose has a two-face width-1 conflict on ray 1. The split
+poses on ray 21 have gaps 1, 10, 2 and 1 in the order (++),(+−),(−+),
+(−−). The reflected P4 avoids the two flank obstructions whenever
+p3 ≥ q1 and p4 ≤ q3, with equality giving the saved width-6 and width-7
+endpoint fans.
+
+Restart at the six ten-face endpoint survivors in the certificate.
+The one that encloses tile 7 uses reflected P0 at rotation 18 and
+reflected P1 at rotation 7. Its exposed interval is all of tile 7
+side 1. The (4,7) fill at tile 7 P1 covers that side, and the direct
+P0 cap at tile 7 P2 closes the last disk. Both corners finish with
+widths (4,6,7,7), so this collar is excluded in a doubly saturated
+or doubly periodic tiling. The rejection is conditional for arbitrary
+tilings. The independently repeated period attack verified that all
+30 inventory-compatible bases fail folded area and all 68 bands
+fail band area. The metric remains unclassified. If a later allocation
+requires a saturated enclosure, the retained ten-face survivor at
+certificate index 3 has only the ordinary width-11 singleton under
+double saturation at tile 7 P1. Its continuation is a separate open
+question. The present search stopped at the first physical closure.
+
+The [hostile review](research/reviews/slot-032-q6-seed37-joint-hostile.md)
+and [independent verifier](research/reviews/changed-angle-q6-seed37-joint-check.sage)
+record the exact comparison scope, placement sequence and period
+domain. The Q5 repair and two-host redesign remain held. No second
+allocation was started.
+
+#### Strict pentagon side subdivision outside the seed-37 torus locus
+
+**Slot 033 closure.** The [four-equality torus review](research/reviews/slot-032-q6-seed37-four-equality-torus-hostile.md)
+retires seed 37's full four-equality locus, including the ten-face
+restart retained in the previous checkpoint. Its periodic tiling
+supersedes the provisional metric status recorded there.
+
+At growth seed 34, child 1, all six ordinary fills of the strict cut
+tile 5 P2 inside tile 2 side 3 pack against the seven-face parent.
+Each split leaves a width-1 or width-2 gap at tile 5 P3, as does
+direct P4. Reflected P4 at rotation 19 is the sole ordinary survivor.
+It supports both parts of side 3 with tile 5 side 1 and tile 7 side 3
+and gives a full disk at the cut. Its width-6 opening at tile 7 P0
+fails double charge only. The ordinary continuation is settled by
+the opposite endpoint.
+
+The first exposed interval is all of tile 2 side 4 from tile 2 P4
+to tile 2 P0, with endpoint openings (ray 13, width 4) and (ray 14,
+width 11). The width-4 endpoint forces one of two P2 caps. Each
+passes tile 2 P0 = tile 4 P1 along ray 13 because its flank length
+is p2 or p1 and p4 < p2 < p1. At that corner the cap half-plane and
+tile 4 share the open sector from ray 13 to ray 14. Both cap overlaps
+were independently verified by exact clipping, so every continuation
+of the parent fails under ordinary angles. The ties at the two cap
+lengths give, respectively, a full disk and a width-4 gap at tile 4
+P1. Neither compulsory joint at the saved metric leaves a slide.
+
+The [certificate](research/certificates/changed-angle-q6-seed34-subdivision.json)
+retains the exact eight-face survivor and both cap failures.
+The [search](research/searches/changed-angle-q6-seed34-subdivision.sage)
+and [independent verifier](research/reviews/changed-angle-q6-seed34-subdivision-check.sage)
+completed. All 300 tested bases and 25 straight bands from that
+survivor fail the required area comparisons. This finite domain
+gives no metric-wide decision. The [hostile review](research/reviews/slot-033-q6-seed34-strict-subdivision-hostile.md)
+gives the native comparison proof and the equality checks.
+
+There is no live restart at this strict-cut occurrence. A later
+allocation revisiting the mechanism needs a different opposite
+tile-4 incidence or a changed length order outside the obstruction.
+The Q5 repair and two-host redesign remain held. No second
+allocation was started.
+
+#### Row 10 whole-edge saturation and the seed-15 period
+
+**Slot 034 checkpoint.** The row-10 length classes include (p_0=q_0).
+The unique side P3 forces a swapped direct half-turn mate. The two
+direct Q3 caps match (p_2=q_3) and (p_4=q_2). The four-face core
+packs. The five lists of oriented whole-edge corner stars have sizes
+(2,2,4,1,1). Exactly one of the 16 combinations agrees on the same
+neighbors at both ends of all five edges. It gives a six-face packing
+enclosing P with support (Q0,Q5,Q3,P3,Q2) in P side order. The
+three motion bases and three straight bands from that collar fail area.
+
+The endpoint fixed point reduces 46 rooted stars to 24 and leaves
+one star per oriented native corner across both species. Developing
+the forced neighbors over the reachable orientations gives an
+eight-representative period candidate. The primary exact check passed
+determinant area and packing. Independent algebraic-real reconstruction
+of the collar and full lattice-image replay are in progress. The
+[certificate](research/certificates/changed-angle-q6-row10-collar.json)
+retains exact poses, transfers and basis.
+
+**Slot 034 closure, exact row-10 torus.** The independent algebraic-real
+replay reproduced the four-face core, the unique six-face collar and
+all six finite area failures. From the 24-star fixed point the eight
+orientation representatives give a four-P, four-Q cell. With r = √3,
+its periods are (1,r) and ((−15+3r)/4,(−3+5r)/4), and the area is
+5r−3. All 32 open-box lattice-image clips have zero area, and equality
+of areas gives full coverage. The geometry recovers 24 whole-edge
+pairs and 16 full vertex links. This settles the first pentagon and
+retires the row-10 metric.
+
+The allocation premise about the earlier period was false. Row 10
+satisfies p0=q0, p1=q5, p2=q3, p4=q2 and q4=q6. It was explicitly
+included in the seed-15 family review. The exact replay confirms the
+five family rows 8, 10, 13, 15 and 16. With the verified seed-37
+torus, all six rows surviving the slot-033 whole-edge endpoint screen
+now have periodic cells. The independent [triple-cut review](research/reviews/slot-034-q6-row10-and-triple-cut-hostile.md)
+also settles the ten cut-eligible rows 9, 12, 17–22, 29 and 30.
+Each lacks the exact double-length host required by the remaining side cut.
+This completes the 45-record classification summarized above.
+
+Exact restart data are the [row-10 certificate](research/certificates/changed-angle-q6-row10-collar.json)
+and [search](research/searches/changed-angle-q6-row10-collar.sage).
+The [independent replay](research/reviews/changed-angle-q6-row10-collar-check.sage)
+and [review](research/reviews/slot-034-q6-row10-collar-hostile.md)
+record the finite domains, native pose table, period and corrected scope.

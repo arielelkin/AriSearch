@@ -1,8 +1,11 @@
 # Discovery checkpoint
 
-**Status: globally unresolved; zero live leads.** All declared experiments are
-complete. The next proposed experiment changes candidate generation to joint
-contact/metric synthesis; it has not started.
+The [December Smith-style pilot](smith-pilot-2026-12-01.md) ranks finite
+growth against periodic witnesses and includes a blind Hat calibration.
+The [convex transfer test](smith-refinement-2026-12-01.md) records the subsequent
+blind controls and the rerun of 14 omission-resistant pairs.
+No convex pair has qualified as a live aperiodic candidate. The October
+checkpoint below covers the earlier fixed-domain experiments.
 
 Latest full checkpoint validation (2026-10-25): **95 tests and all fresh bundle
 replays passed**, with source/evidence unchanged during the checks. The
@@ -92,6 +95,6 @@ field when inspecting a newly generated run.
   and exact comparison against the retained baseline.
 - `checkpoint`, `generate`: complete read-only validation and guarded new runs.
 
-No general mixed-polygon growth engine or saved-patch extension interface has
-been implemented. Native boundary `--grow` searches for a fresh larger patch;
+The December pilot supports bounded growth of convex rational polygon pairs
+from single tiles or supplied motifs. The October native boundary `--grow` searches for a fresh larger patch;
 it does not extend a particular saved assignment.
