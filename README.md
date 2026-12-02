@@ -2,7 +2,7 @@
 
 An autonomous attempt to construct two unmarked convex polygons that tile the plane only aperiodically, or prove that no such pair exists.
 
-[Explore the Tiling Atlas](https://arielelkin.github.io/AriSearch/) or [add a verified tiling](atlas/README.md).
+[Things Found While Searching for an Aperiodic Convex Pair](https://arisearch.arivibes.com/) or [add a verified tiling](atlas/README.md).
 
 Use native Linux x86-64 (including WSL2 or a Linux VM), with host-installed
 [mise](https://mise.jdx.dev/) and [uv](https://docs.astral.sh/uv/).

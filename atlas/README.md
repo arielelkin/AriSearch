@@ -1,4 +1,4 @@
-# Tiling Atlas
+# Things Found While Searching for an Aperiodic Convex Pair
 
 From the repository root, build the standalone page and check the Fibonacci construction.
 
