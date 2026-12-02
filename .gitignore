@@ -7,3 +7,5 @@ __pycache__/
 
 # Advisory locks are recreated by checkpoint jobs.
 research/certificates/*.lock
+
+/dist/

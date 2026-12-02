@@ -21,3 +21,5 @@ Begin by creating or resuming [discovery-log.md](discovery-log.md). Preserve the
 Do not weaken the mathematical target because of computational or context limits. Do not promote partial results as a resolution. Follow the actual-limit termination rule in [research-protocol.md](research-protocol.md) when necessary.
 
 Begin now.
+
+When research verifies a previously uncatalogued plane tiling, include its stable atlas ID, drawing geometry, and linked construction or certificate in the same change. Check existing entries for equivalent tilings. See [the atlas workflow](atlas/README.md).

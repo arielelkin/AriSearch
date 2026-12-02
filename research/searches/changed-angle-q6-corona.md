@@ -103,7 +103,13 @@ The 150 family/relabeling angle tests leave exactly two Type 2
 relabelings, requiring p2=p4 or p1=p3, and one Type 5, requiring
 p3=p4 and p1=p2. Both free samples satisfy p1=p3 and thus meet
 the reflected Type 2 criterion. The finite period attack did not
-construct the corresponding P-only lattice cell. The free patch branch result
+construct the corresponding P-only lattice cell. An atlas follow-up
+constructed a four-pentagon cell shared by the free and tied samples.
+A reflected pentagon joins side 3 to side 1, and a half-turn about
+the midpoint of side 0 completes the four-face motif. Its period
+parallelogram has the combined area of the four faces. The
+[exact replay](../reviews/changed-angle-q6-type2-cell.sage) checks every
+translate whose bounding box can meet another face. The free patch branch result
 concerns only the displayed labeled incidence.
 
 ## Replay
