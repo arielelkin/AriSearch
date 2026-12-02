@@ -1,0 +1,778 @@
+[
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 1,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        14,
+        "zeta20^7 + zeta20^5 + zeta20^4 + zeta20^3 + zeta20 + 1"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 2,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        14,
+        "zeta20^7 + zeta20^5 + zeta20^4 + zeta20^3 + zeta20 + 1"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 3,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        12,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^2 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 4,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        12,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^2 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 5,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        14,
+        "zeta20^7 + zeta20^5 + zeta20^4 + zeta20^3 + zeta20 + 1"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 6,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        14,
+        "zeta20^7 + zeta20^5 + zeta20^4 + zeta20^3 + zeta20 + 1"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 7,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        12,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^2 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      4,
+      4
+    ],
+    "star": 8,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        12,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^2 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      8
+    ],
+    "star": 1,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        12,
+        "zeta20^7 + zeta20^5 + zeta20^3 + zeta20^2 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        3,
+        7
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      8
+    ],
+    "star": 2,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        10,
+        "-zeta20^7 + 2*zeta20^5 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^3 + zeta20^2 + zeta20"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        8
+      ],
+      [
+        4,
+        8,
+        2
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      8
+    ],
+    "star": 3,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        12,
+        "zeta20^7 + zeta20^5 + zeta20^3 + zeta20^2 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        3,
+        7
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      4,
+      8
+    ],
+    "star": 4,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        8,
+        "-zeta20^7 - zeta20^6 + zeta20^5 + zeta20^4 - zeta20^3 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^3 + zeta20^2 + zeta20"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        6
+      ],
+      [
+        4,
+        8,
+        2
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      8,
+      4
+    ],
+    "star": 1,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        8,
+        "-zeta20^7 - zeta20^6 + 2*zeta20^5 + zeta20^4 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        7
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      8,
+      4
+    ],
+    "star": 2,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        8,
+        "-zeta20^7 - zeta20^6 + 2*zeta20^5 + zeta20^4 - zeta20^2 + 2*zeta20 + 2"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        7
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      8,
+      4
+    ],
+    "star": 3,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        14,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^4 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        1,
+        18,
+        "zeta20^7 + zeta20^6 + zeta20^5 - zeta20^4 + zeta20^2"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        12
+      ],
+      [
+        4,
+        9,
+        1
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  },
+  {
+    "order": [
+      8,
+      4
+    ],
+    "star": 4,
+    "seed": [
+      [
+        1,
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        -1,
+        14,
+        "-zeta20^7 + 2*zeta20^5 + zeta20^4 + 2*zeta20 + 1"
+      ],
+      [
+        1,
+        -1,
+        16,
+        "zeta20^7 + zeta20^6 + zeta20^5 + zeta20^3 + zeta20 + 1"
+      ]
+    ],
+    "endpoint_gaps": [
+      [
+        2,
+        11,
+        12
+      ],
+      [
+        4,
+        7,
+        3
+      ]
+    ],
+    "status": "dead",
+    "nodes": 1,
+    "depth": 0,
+    "leaves": {
+      "angle": 1
+    }
+  }
+]

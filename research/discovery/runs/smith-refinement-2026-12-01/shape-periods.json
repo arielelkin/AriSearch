@@ -1,0 +1,1861 @@
+[
+  {
+    "id": "059dd2ba3149",
+    "coordinate_unit": 1,
+    "normalized_span": 12,
+    "limits": {
+      "max_tiles": 8,
+      "max_index": 128,
+      "max_domains_per_inventory": 72,
+      "max_placements": 1024,
+      "deterministic_solve_time_per_domain": 0.075,
+      "torus_orientations": "D4 in supplied Cartesian frame",
+      "seam_divisions": 2,
+      "max_two_tile_motifs": 96,
+      "max_three_tile_motifs": 128,
+      "max_grid_span": 48,
+      "anchor_phases": "shared primitive integer coordinate grid"
+    },
+    "runs": [
+      {
+        "species": [
+          0
+        ],
+        "attempts": [],
+        "motifs_tested": 1,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "059dd2ba3149",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              12,
+              1
+            ],
+            [
+              6,
+              13
+            ]
+          ],
+          "placements": [
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  -6,
+                  -10
+                ],
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  -6,
+                  -4
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      },
+      {
+        "species": [
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 1,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "059dd2ba3149",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              -6,
+              -10
+            ],
+            [
+              6,
+              -11
+            ]
+          ],
+          "placements": [
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  -4
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  6,
+                  5
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            },
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  0,
+                  -5
+                ],
+                [
+                  6,
+                  -9
+                ],
+                [
+                  12,
+                  -6
+                ],
+                [
+                  12,
+                  -4
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      },
+      {
+        "species": [
+          0,
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 4,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "059dd2ba3149",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              12,
+              1
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "placements": [
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  -6,
+                  -9
+                ],
+                [
+                  6,
+                  -5
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  -6,
+                  -4
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "7754e1f5cc9d",
+    "coordinate_unit": 1,
+    "normalized_span": 12,
+    "limits": {
+      "max_tiles": 8,
+      "max_index": 128,
+      "max_domains_per_inventory": 72,
+      "max_placements": 1024,
+      "deterministic_solve_time_per_domain": 0.075,
+      "torus_orientations": "D4 in supplied Cartesian frame",
+      "seam_divisions": 2,
+      "max_two_tile_motifs": 96,
+      "max_three_tile_motifs": 128,
+      "max_grid_span": 48,
+      "anchor_phases": "shared primitive integer coordinate grid"
+    },
+    "runs": [
+      {
+        "species": [
+          0
+        ],
+        "attempts": [
+          {
+            "hnf": [
+              10,
+              5,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              16,
+              8,
+              5
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              9,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              71,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              8,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              12,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              9,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              11,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              29,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              31,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              18,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              22,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              58,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              62,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              4,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              6,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              16,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              24,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              16,
+              7,
+              5
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              16,
+              9,
+              5
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              35,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              45,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              3,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              7,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              24,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              56,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              9,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              11,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              36,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              44,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              2,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              8,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              8,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              32,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              1,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              9,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              7,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              13,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              8,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              12,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              68,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              72,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              0,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              10,
+              0,
+              8
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              1,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              7,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              10,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              70,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              2,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              6,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              10,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              30,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              3,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              5,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              30,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              50,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              8,
+              4,
+              10
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              20,
+              10,
+              4
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              16,
+              6,
+              5
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              16,
+              10,
+              5
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              15,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              25,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              11,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              29,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              51,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              69,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              7,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              33,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              34,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              80,
+              46,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              17,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              40,
+              23,
+              2
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          }
+        ],
+        "motifs_tested": 30,
+        "three_tile_motifs_tested": 114,
+        "grid_status": "GRID_SEARCH",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          1
+        ],
+        "attempts": [
+          {
+            "hnf": [
+              41,
+              11,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              30,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              45,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              78,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              11,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              56,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              67,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              112,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              16,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              25,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              54,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              69,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              22,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              28,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              95,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              101,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              13,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              19,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              104,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              110,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              34,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              47,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              76,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              89,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              10,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              31,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              12,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              111,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              12,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              29,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              51,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              72,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              10,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              37,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              86,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              113,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              15,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              26,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              33,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              90,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              9,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              32,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              27,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              96,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              38,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              55,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              68,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              85,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              14,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              44,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              79,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              109,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              16,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              23,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              100,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              107,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              13,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              28,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              57,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              66,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              17,
+              3
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              24,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              36,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              87,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              41,
+              14,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              41,
+              27,
+              3
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              9,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              114,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              26,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              52,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          },
+          {
+            "hnf": [
+              123,
+              71,
+              1
+            ],
+            "status": "INFEASIBLE"
+          },
+          {
+            "hnf": [
+              123,
+              97,
+              1
+            ],
+            "status": "ANCHOR_SELF_OVERLAP"
+          }
+        ],
+        "motifs_tested": 30,
+        "three_tile_motifs_tested": 102,
+        "grid_status": "GRID_SEARCH",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          0,
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 32,
+        "three_tile_motifs_tested": 128,
+        "grid_status": "NO_AREA_COMPATIBLE_DOMAIN",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      }
+    ]
+  },
+  {
+    "id": "844ef332f391",
+    "coordinate_unit": 2,
+    "normalized_span": 126,
+    "limits": {
+      "max_tiles": 8,
+      "max_index": 128,
+      "max_domains_per_inventory": 72,
+      "max_placements": 1024,
+      "deterministic_solve_time_per_domain": 0.075,
+      "torus_orientations": "D4 in supplied Cartesian frame",
+      "seam_divisions": 2,
+      "max_two_tile_motifs": 96,
+      "max_three_tile_motifs": 128,
+      "max_grid_span": 48,
+      "anchor_phases": "shared primitive integer coordinate grid"
+    },
+    "runs": [
+      {
+        "species": [
+          0
+        ],
+        "attempts": [],
+        "motifs_tested": 48,
+        "three_tile_motifs_tested": 128,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 30,
+        "three_tile_motifs_tested": 111,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          0,
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 36,
+        "three_tile_motifs_tested": 128,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      }
+    ]
+  },
+  {
+    "id": "b48195ee4603",
+    "coordinate_unit": 1,
+    "normalized_span": 7,
+    "limits": {
+      "max_tiles": 8,
+      "max_index": 128,
+      "max_domains_per_inventory": 72,
+      "max_placements": 1024,
+      "deterministic_solve_time_per_domain": 0.075,
+      "torus_orientations": "D4 in supplied Cartesian frame",
+      "seam_divisions": 2,
+      "max_two_tile_motifs": 96,
+      "max_three_tile_motifs": 128,
+      "max_grid_span": 48,
+      "anchor_phases": "shared primitive integer coordinate grid"
+    },
+    "runs": [
+      {
+        "species": [
+          0
+        ],
+        "attempts": [],
+        "motifs_tested": 1,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "b48195ee4603",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              -2,
+              -11
+            ],
+            [
+              2,
+              -12
+            ]
+          ],
+          "placements": [
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  0,
+                  -5
+                ],
+                [
+                  2,
+                  -6
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      },
+      {
+        "species": [
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 1,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "b48195ee4603",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              2,
+              -6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "placements": [
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  -2,
+                  -6
+                ],
+                [
+                  0,
+                  -7
+                ],
+                [
+                  2,
+                  -6
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  -2,
+                  -1
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      },
+      {
+        "species": [
+          0,
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 3,
+        "three_tile_motifs_tested": 0,
+        "grid_status": "WITNESS_FROM_MOTIF",
+        "status": "PERIODIC_WITNESS",
+        "witness": {
+          "kind": "cartesian_periodic",
+          "candidate": "b48195ee4603",
+          "method": "shape-derived partial seam",
+          "coordinate_scale": 1,
+          "period_vectors": [
+            [
+              2,
+              -6
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "placements": [
+            {
+              "species": 0,
+              "polygon": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "species": 1,
+              "polygon": [
+                [
+                  -2,
+                  -6
+                ],
+                [
+                  0,
+                  -7
+                ],
+                [
+                  2,
+                  -6
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  -2,
+                  -1
+                ]
+              ]
+            }
+          ]
+        },
+        "verification": {
+          "valid": true,
+          "placements": 2,
+          "placement_pair_checks": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "d6789a65d4e0",
+    "coordinate_unit": 1,
+    "normalized_span": 338,
+    "limits": {
+      "max_tiles": 8,
+      "max_index": 128,
+      "max_domains_per_inventory": 72,
+      "max_placements": 1024,
+      "deterministic_solve_time_per_domain": 0.075,
+      "torus_orientations": "D4 in supplied Cartesian frame",
+      "seam_divisions": 2,
+      "max_two_tile_motifs": 96,
+      "max_three_tile_motifs": 128,
+      "max_grid_span": 48,
+      "anchor_phases": "shared primitive integer coordinate grid"
+    },
+    "runs": [
+      {
+        "species": [
+          0
+        ],
+        "attempts": [],
+        "motifs_tested": 48,
+        "three_tile_motifs_tested": 128,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 30,
+        "three_tile_motifs_tested": 111,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      },
+      {
+        "species": [
+          0,
+          1
+        ],
+        "attempts": [],
+        "motifs_tested": 24,
+        "three_tile_motifs_tested": 128,
+        "grid_status": "COORDINATE_SPAN_CAP",
+        "status": "NO_WITNESS_WITHIN_BOUNDS"
+      }
+    ]
+  }
+]

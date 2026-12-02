@@ -1,0 +1,1383 @@
+{
+  "limits": {
+    "max_vectors": 64,
+    "max_bases": 192,
+    "max_torus_tiles": 8,
+    "deterministic_solve_time_per_basis": 0.04
+  },
+  "rows": [
+    {
+      "id": "059dd2ba3149",
+      "patches": [
+        {
+          "seed_tile": 0,
+          "rng_seed": 11,
+          "observed_tiles": 31,
+          "distinct_vectors": 39,
+          "area_compatible_bases": 126,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "059dd2ba3149",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                12,
+                1
+              ],
+              [
+                0,
+                24
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -1,
+                    -45
+                  ],
+                  [
+                    5,
+                    -48
+                  ],
+                  [
+                    11,
+                    -44
+                  ],
+                  [
+                    11,
+                    -38
+                  ],
+                  [
+                    -1,
+                    -42
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    11,
+                    -17
+                  ],
+                  [
+                    23,
+                    -13
+                  ],
+                  [
+                    23,
+                    -11
+                  ],
+                  [
+                    17,
+                    -8
+                  ],
+                  [
+                    11,
+                    -12
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    5,
+                    -54
+                  ],
+                  [
+                    17,
+                    -50
+                  ],
+                  [
+                    17,
+                    -47
+                  ],
+                  [
+                    11,
+                    -44
+                  ],
+                  [
+                    5,
+                    -48
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    5,
+                    -57
+                  ],
+                  [
+                    11,
+                    -60
+                  ],
+                  [
+                    17,
+                    -56
+                  ],
+                  [
+                    17,
+                    -50
+                  ],
+                  [
+                    5,
+                    -54
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 4,
+            "placement_pair_checks": 10
+          }
+        },
+        {
+          "seed_tile": 0,
+          "rng_seed": 29,
+          "observed_tiles": 32,
+          "distinct_vectors": 36,
+          "area_compatible_bases": 195,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "059dd2ba3149",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                12,
+                1
+              ],
+              [
+                6,
+                -11
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    11,
+                    -41
+                  ],
+                  [
+                    23,
+                    -37
+                  ],
+                  [
+                    23,
+                    -34
+                  ],
+                  [
+                    17,
+                    -31
+                  ],
+                  [
+                    11,
+                    -35
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -1,
+                    -44
+                  ],
+                  [
+                    5,
+                    -47
+                  ],
+                  [
+                    11,
+                    -43
+                  ],
+                  [
+                    11,
+                    -38
+                  ],
+                  [
+                    -1,
+                    -42
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 11,
+          "observed_tiles": 32,
+          "distinct_vectors": 29,
+          "area_compatible_bases": 150,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "059dd2ba3149",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                12,
+                -1
+              ],
+              [
+                6,
+                -12
+              ]
+            ],
+            "placements": [
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -5,
+                    12
+                  ],
+                  [
+                    1,
+                    8
+                  ],
+                  [
+                    7,
+                    11
+                  ],
+                  [
+                    7,
+                    13
+                  ],
+                  [
+                    -5,
+                    17
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -23,
+                    7
+                  ],
+                  [
+                    -11,
+                    3
+                  ],
+                  [
+                    -11,
+                    9
+                  ],
+                  [
+                    -17,
+                    13
+                  ],
+                  [
+                    -23,
+                    10
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 29,
+          "observed_tiles": 32,
+          "distinct_vectors": 24,
+          "area_compatible_bases": 141,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "059dd2ba3149",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                6,
+                11
+              ],
+              [
+                6,
+                -12
+              ]
+            ],
+            "placements": [
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -11,
+                    7
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    8
+                  ],
+                  [
+                    -5,
+                    12
+                  ],
+                  [
+                    -11,
+                    9
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -11,
+                    1
+                  ],
+                  [
+                    -5,
+                    -3
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    -11,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "7754e1f5cc9d",
+      "patches": [
+        {
+          "seed_tile": 0,
+          "rng_seed": 11,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 0,
+          "rng_seed": 29,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 11,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 29,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        }
+      ]
+    },
+    {
+      "id": "844ef332f391",
+      "patches": [
+        {
+          "seed_tile": 0,
+          "rng_seed": 11,
+          "observed_tiles": 33,
+          "distinct_vectors": 19,
+          "area_compatible_bases": 52,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "844ef332f391",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                0,
+                338
+              ],
+              [
+                338,
+                0
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -72,
+                    23
+                  ],
+                  [
+                    18,
+                    -157
+                  ],
+                  [
+                    44,
+                    -157
+                  ],
+                  [
+                    74,
+                    -139
+                  ],
+                  [
+                    134,
+                    1
+                  ],
+                  [
+                    44,
+                    181
+                  ],
+                  [
+                    18,
+                    181
+                  ],
+                  [
+                    -12,
+                    163
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    44,
+                    181
+                  ],
+                  [
+                    134,
+                    1
+                  ],
+                  [
+                    266,
+                    23
+                  ],
+                  [
+                    326,
+                    163
+                  ],
+                  [
+                    74,
+                    199
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -264,
+                    -139
+                  ],
+                  [
+                    -12,
+                    -175
+                  ],
+                  [
+                    18,
+                    -157
+                  ],
+                  [
+                    -72,
+                    23
+                  ],
+                  [
+                    -204,
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 3,
+            "placement_pair_checks": 6
+          }
+        },
+        {
+          "seed_tile": 0,
+          "rng_seed": 29,
+          "observed_tiles": 33,
+          "distinct_vectors": 19,
+          "area_compatible_bases": 52,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "844ef332f391",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                0,
+                338
+              ],
+              [
+                338,
+                0
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -72,
+                    23
+                  ],
+                  [
+                    18,
+                    -157
+                  ],
+                  [
+                    44,
+                    -157
+                  ],
+                  [
+                    74,
+                    -139
+                  ],
+                  [
+                    134,
+                    1
+                  ],
+                  [
+                    44,
+                    181
+                  ],
+                  [
+                    18,
+                    181
+                  ],
+                  [
+                    -12,
+                    163
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    44,
+                    181
+                  ],
+                  [
+                    134,
+                    1
+                  ],
+                  [
+                    266,
+                    23
+                  ],
+                  [
+                    326,
+                    163
+                  ],
+                  [
+                    74,
+                    199
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -264,
+                    -139
+                  ],
+                  [
+                    -12,
+                    -175
+                  ],
+                  [
+                    18,
+                    -157
+                  ],
+                  [
+                    -72,
+                    23
+                  ],
+                  [
+                    -204,
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 3,
+            "placement_pair_checks": 6
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 11,
+          "observed_tiles": 33,
+          "distinct_vectors": 19,
+          "area_compatible_bases": 56,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "844ef332f391",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                0,
+                338
+              ],
+              [
+                338,
+                0
+              ]
+            ],
+            "placements": [
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -195,
+                    -16
+                  ],
+                  [
+                    -159,
+                    -268
+                  ],
+                  [
+                    -19,
+                    -208
+                  ],
+                  [
+                    3,
+                    -76
+                  ],
+                  [
+                    -177,
+                    14
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -357,
+                    -208
+                  ],
+                  [
+                    -177,
+                    -298
+                  ],
+                  [
+                    -159,
+                    -268
+                  ],
+                  [
+                    -195,
+                    -16
+                  ],
+                  [
+                    -335,
+                    -76
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -177,
+                    14
+                  ],
+                  [
+                    3,
+                    -76
+                  ],
+                  [
+                    143,
+                    -16
+                  ],
+                  [
+                    161,
+                    14
+                  ],
+                  [
+                    161,
+                    40
+                  ],
+                  [
+                    -19,
+                    130
+                  ],
+                  [
+                    -159,
+                    70
+                  ],
+                  [
+                    -177,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 3,
+            "placement_pair_checks": 6
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 29,
+          "observed_tiles": 33,
+          "distinct_vectors": 19,
+          "area_compatible_bases": 56,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "844ef332f391",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                0,
+                338
+              ],
+              [
+                338,
+                0
+              ]
+            ],
+            "placements": [
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -195,
+                    -16
+                  ],
+                  [
+                    -159,
+                    -268
+                  ],
+                  [
+                    -19,
+                    -208
+                  ],
+                  [
+                    3,
+                    -76
+                  ],
+                  [
+                    -177,
+                    14
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -357,
+                    -208
+                  ],
+                  [
+                    -177,
+                    -298
+                  ],
+                  [
+                    -159,
+                    -268
+                  ],
+                  [
+                    -195,
+                    -16
+                  ],
+                  [
+                    -335,
+                    -76
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -177,
+                    14
+                  ],
+                  [
+                    3,
+                    -76
+                  ],
+                  [
+                    143,
+                    -16
+                  ],
+                  [
+                    161,
+                    14
+                  ],
+                  [
+                    161,
+                    40
+                  ],
+                  [
+                    -19,
+                    130
+                  ],
+                  [
+                    -159,
+                    70
+                  ],
+                  [
+                    -177,
+                    40
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 3,
+            "placement_pair_checks": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "b48195ee4603",
+      "patches": [
+        {
+          "seed_tile": 0,
+          "rng_seed": 11,
+          "observed_tiles": 26,
+          "distinct_vectors": 16,
+          "area_compatible_bases": 32,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "b48195ee4603",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                8,
+                -1
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -19,
+                    7
+                  ],
+                  [
+                    -15,
+                    7
+                  ],
+                  [
+                    -15,
+                    12
+                  ],
+                  [
+                    -17,
+                    13
+                  ],
+                  [
+                    -19,
+                    13
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -23,
+                    8
+                  ],
+                  [
+                    -21,
+                    7
+                  ],
+                  [
+                    -19,
+                    7
+                  ],
+                  [
+                    -19,
+                    13
+                  ],
+                  [
+                    -21,
+                    14
+                  ],
+                  [
+                    -23,
+                    13
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -17,
+                    13
+                  ],
+                  [
+                    -15,
+                    12
+                  ],
+                  [
+                    -13,
+                    13
+                  ],
+                  [
+                    -13,
+                    18
+                  ],
+                  [
+                    -15,
+                    19
+                  ],
+                  [
+                    -17,
+                    19
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -21,
+                    2
+                  ],
+                  [
+                    -19,
+                    1
+                  ],
+                  [
+                    -17,
+                    1
+                  ],
+                  [
+                    -17,
+                    7
+                  ],
+                  [
+                    -21,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 4,
+            "placement_pair_checks": 10
+          }
+        },
+        {
+          "seed_tile": 0,
+          "rng_seed": 29,
+          "observed_tiles": 14,
+          "distinct_vectors": 7,
+          "area_compatible_bases": 7,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "b48195ee4603",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                6,
+                6
+              ],
+              [
+                2,
+                -6
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    -19,
+                    7
+                  ],
+                  [
+                    -15,
+                    7
+                  ],
+                  [
+                    -15,
+                    12
+                  ],
+                  [
+                    -17,
+                    13
+                  ],
+                  [
+                    -19,
+                    13
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    -23,
+                    7
+                  ],
+                  [
+                    -21,
+                    6
+                  ],
+                  [
+                    -19,
+                    7
+                  ],
+                  [
+                    -19,
+                    13
+                  ],
+                  [
+                    -21,
+                    13
+                  ],
+                  [
+                    -23,
+                    12
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 11,
+          "observed_tiles": 18,
+          "distinct_vectors": 11,
+          "area_compatible_bases": 27,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "b48195ee4603",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                8,
+                0
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "placements": [
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    15,
+                    -8
+                  ],
+                  [
+                    17,
+                    -8
+                  ],
+                  [
+                    19,
+                    -7
+                  ],
+                  [
+                    19,
+                    -2
+                  ],
+                  [
+                    17,
+                    -1
+                  ],
+                  [
+                    15,
+                    -2
+                  ]
+                ]
+              },
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    11,
+                    -7
+                  ],
+                  [
+                    13,
+                    -8
+                  ],
+                  [
+                    15,
+                    -8
+                  ],
+                  [
+                    15,
+                    -2
+                  ],
+                  [
+                    11,
+                    -2
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 29,
+          "observed_tiles": 14,
+          "distinct_vectors": 7,
+          "area_compatible_bases": 2,
+          "basis_statuses": {
+            "OPTIMAL": 1
+          },
+          "status": "PERIODIC_WITNESS",
+          "witness": {
+            "kind": "cartesian_periodic",
+            "candidate": "b48195ee4603",
+            "method": "periods from observed patch",
+            "coordinate_scale": 1,
+            "period_vectors": [
+              [
+                2,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ],
+            "placements": [
+              {
+                "species": 0,
+                "polygon": [
+                  [
+                    19,
+                    -7
+                  ],
+                  [
+                    23,
+                    -7
+                  ],
+                  [
+                    23,
+                    -1
+                  ],
+                  [
+                    21,
+                    -1
+                  ],
+                  [
+                    19,
+                    -2
+                  ]
+                ]
+              },
+              {
+                "species": 1,
+                "polygon": [
+                  [
+                    17,
+                    -1
+                  ],
+                  [
+                    19,
+                    -2
+                  ],
+                  [
+                    21,
+                    -1
+                  ],
+                  [
+                    21,
+                    4
+                  ],
+                  [
+                    19,
+                    5
+                  ],
+                  [
+                    17,
+                    5
+                  ]
+                ]
+              }
+            ]
+          },
+          "verification": {
+            "valid": true,
+            "placements": 2,
+            "placement_pair_checks": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "d6789a65d4e0",
+      "patches": [
+        {
+          "seed_tile": 0,
+          "rng_seed": 11,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 0,
+          "rng_seed": 29,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 11,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        },
+        {
+          "seed_tile": 1,
+          "rng_seed": 29,
+          "observed_tiles": 1,
+          "distinct_vectors": 0,
+          "area_compatible_bases": 0,
+          "basis_statuses": {},
+          "status": "NO_WITNESS_WITHIN_BOUNDS"
+        }
+      ]
+    }
+  ]
+}

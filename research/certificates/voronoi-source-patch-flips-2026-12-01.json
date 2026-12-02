@@ -1,0 +1,64 @@
+[
+  {
+    "source": "three",
+    "counts": [
+      {
+        "tiles": 1,
+        "indexed_animals": 3,
+        "distinct_outsides_cumulative": 2
+      },
+      {
+        "tiles": 2,
+        "indexed_animals": 9,
+        "distinct_outsides_cumulative": 8
+      },
+      {
+        "tiles": 3,
+        "indexed_animals": 36,
+        "distinct_outsides_cumulative": 28
+      },
+      {
+        "tiles": 4,
+        "indexed_animals": 160,
+        "distinct_outsides_cumulative": 114
+      },
+      {
+        "tiles": 5,
+        "indexed_animals": 753,
+        "distinct_outsides_cumulative": 499
+      }
+    ],
+    "first_flip_size": null
+  },
+  {
+    "source": "four",
+    "counts": [
+      {
+        "tiles": 1,
+        "indexed_animals": 4,
+        "distinct_outsides_cumulative": 2
+      },
+      {
+        "tiles": 2,
+        "indexed_animals": 12,
+        "distinct_outsides_cumulative": 10
+      },
+      {
+        "tiles": 3,
+        "indexed_animals": 44,
+        "distinct_outsides_cumulative": 32
+      },
+      {
+        "tiles": 4,
+        "indexed_animals": 176,
+        "distinct_outsides_cumulative": 128
+      },
+      {
+        "tiles": 5,
+        "indexed_animals": 744,
+        "distinct_outsides_cumulative": 500
+      }
+    ],
+    "first_flip_size": null
+  }
+]

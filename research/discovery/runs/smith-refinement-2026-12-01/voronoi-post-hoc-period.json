@@ -1,0 +1,116 @@
+{
+  "id": "844ef332f391",
+  "max_three_tile_motifs": 1024,
+  "three_tile_motifs_tested": 288,
+  "status": "PERIODIC_WITNESS",
+  "witness": {
+    "kind": "cartesian_periodic",
+    "candidate": "844ef332f391",
+    "method": "shape-derived three-tile full-edge motif",
+    "coordinate_scale": 1,
+    "period_vectors": [
+      [
+        0,
+        338
+      ],
+      [
+        338,
+        0
+      ]
+    ],
+    "placements": [
+      {
+        "species": 0,
+        "polygon": [
+          [
+            0,
+            0
+          ],
+          [
+            90,
+            -180
+          ],
+          [
+            116,
+            -180
+          ],
+          [
+            146,
+            -162
+          ],
+          [
+            206,
+            -22
+          ],
+          [
+            116,
+            158
+          ],
+          [
+            90,
+            158
+          ],
+          [
+            60,
+            140
+          ]
+        ]
+      },
+      {
+        "species": 1,
+        "polygon": [
+          [
+            -192,
+            -162
+          ],
+          [
+            60,
+            -198
+          ],
+          [
+            90,
+            -180
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -132,
+            -22
+          ]
+        ]
+      },
+      {
+        "species": 1,
+        "polygon": [
+          [
+            116,
+            -180
+          ],
+          [
+            206,
+            -360
+          ],
+          [
+            338,
+            -338
+          ],
+          [
+            398,
+            -198
+          ],
+          [
+            146,
+            -162
+          ]
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "valid": true,
+    "placements": 3,
+    "placement_pair_checks": 6
+  }
+}
